@@ -51,8 +51,13 @@ concepts/
   food-supply.html
   property-advisory.html
   realty.html
+404.html
+apple-touch-icon.png
 do-small-businesses-in-port-harcourt-need-a-website.html
 ecommerce-website-developer-port-harcourt.html
+favicon-96x96.png
+favicon.ico
+favicon.svg
 how-much-does-a-website-cost-in-nigeria.html
 how-to-accept-payments-on-a-nigerian-website.html
 index.html
@@ -61,13 +66,106 @@ og.svg
 README.md
 robots.txt
 shopify-vs-custom-built-store-nigeria.html
+site.webmanifest
 sitemap.xml
+web-app-manifest-192x192.png
+web-app-manifest-512x512.png
 website-design-for-small-businesses-nigeria.html
 website-design-port-harcourt.html
 
 ================================================================
 Files
 ================================================================
+
+================
+File: 404.html
+================
+ 1: <!DOCTYPE html>
+ 2: <html lang="en">
+ 3: <head>
+ 4: <meta charset="UTF-8">
+ 5: <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+ 6: <meta name="color-scheme" content="light">
+ 7: <meta name="robots" content="noindex">
+ 8: <title>Page Not Found | Fritt</title>
+ 9: <meta name="description" content="That page does not exist. Go back to the Fritt homepage to find website design and ecommerce packages in Port Harcourt.">
+10: <link rel="canonical" href="https://fritt.org/404.html">
+11: <link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg">
+12: <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+13: <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+14: <meta name="theme-color" content="#0f2748">
+15: <style>
+16: :root{
+17:   --navy:#0f2748;--green:#1f7a4d;--gold:#c08a2e;--soft:#f5f8fb;
+18:   --muted:#5d6b7c;--line:#e3e9f0;
+19: }
+20: *{box-sizing:border-box}
+21: body{margin:0;background:#fff;color:var(--navy);font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.65}
+22: a{color:inherit}
+23: .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+24: header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+25: .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+26: .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:.02em}
+27: .logo-mark{width:38px;height:38px;border-radius:10px;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:Georgia,serif;font-weight:700;border-bottom:3px solid var(--gold)}
+28: .logo small{display:block;font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600}
+29: nav a.link{text-decoration:none;margin-left:22px;font-size:.92rem;font-weight:600}
+30: .btn{display:inline-block;padding:13px 22px;border-radius:10px;text-decoration:none;font-weight:700;font-size:.94rem;border:2px solid var(--green);background:var(--green);color:#fff;transition:.2s}
+31: .btn:hover{transform:translateY(-2px)}
+32: .btn.alt{background:#fff;color:var(--navy);border-color:var(--navy)}
+33: .btn.alt:hover{background:var(--navy);color:#fff}
+34: main{padding:80px 0}
+35: .kicker{color:var(--gold);font-weight:800;letter-spacing:.22em;text-transform:uppercase;font-size:.76rem}
+36: h1{font-size:clamp(2.2rem,5.6vw,3.6rem);line-height:1.08;letter-spacing:-.02em;margin:14px 0 18px}
+37: .lead{font-size:1.1rem;color:var(--muted);max-width:54ch;margin:0 0 28px}
+38: .cta{display:flex;gap:12px;flex-wrap:wrap}
+39: footer{border-top:1px solid var(--line);padding:28px 22px;color:var(--muted);font-size:.88rem;text-align:center}
+40: @media(max-width:680px){
+41:   nav a.link{display:none}
+42:   main{padding:56px 0}
+43: }
+44: </style>
+45: </head>
+46: <body>
+47: <header>
+48:   <div class="wrap nav">
+49:     <a class="logo" href="/">
+50:       <span class="logo-mark">F</span>
+51:       <span><b>Fritt</b><small>Websites by Jordan Sede</small></span>
+52:     </a>
+53:     <nav>
+54:       <a class="link" href="/#services">Services</a>
+55:       <a class="link" href="/#packages">Packages</a>
+56:       <a class="link" href="/#work">Work</a>
+57:       <a class="link" href="/#contact">Contact</a>
+58:     </nav>
+59:   </div>
+60: </header>
+61: 
+62: <main>
+63:   <div class="wrap">
+64:     <div class="kicker">Page not found</div>
+65:     <h1>That page is not here.</h1>
+66:     <p class="lead">The link may be out of date, or the page has moved. You can go back to the homepage to find the website design and ecommerce packages, or message me on WhatsApp if you were looking for something specific.</p>
+67:     <div class="cta">
+68:       <a class="btn" href="/">Back to the homepage</a>
+69:       <a class="btn alt" href="https://wa.me/2349169472000?text=Hi%20Fritt%2C%20I%20need%20a%20website." target="_blank" rel="noopener">WhatsApp me SITE</a>
+70:     </div>
+71:   </div>
+72: </main>
+73: 
+74: <footer>
+75:   <div class="wrap">
+76:     © <span id="yr"></span> Fritt. Concept demos are anonymised and not affiliated with any real business.
+77:     <div style="margin-top:8px">
+78:       <a href="https://fritt.org">Fritt</a> ·
+79:       <a href="https://tracker.fritt.org">Fritt Tracker</a> ·
+80:       <a href="https://roastroom.fritt.org">The Roast Room</a>
+81:     </div>
+82:   </div>
+83: </footer>
+84: <script>document.getElementById("yr").textContent = new Date().getFullYear();</script>
+85: </body>
+86: </html>
 
 ================
 File: concepts/food-supply.html
@@ -1152,275 +1250,298 @@ File: ecommerce-website-developer-port-harcourt.html
   5: <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   6: <meta name="color-scheme" content="light">
   7: <title>Ecommerce Website Developer in Port Harcourt | Fritt Online Stores</title>
-  8: <link rel="icon" type="image/svg+xml" sizes="any" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 38 38'%3E%3Cdefs%3E%3CclipPath id='c'%3E%3Crect width='38' height='38' rx='10'/%3E%3C/clipPath%3E%3C/defs%3E%3Cg clip-path='url(%23c)'%3E%3Crect width='38' height='38' fill='%230f2748'/%3E%3Crect x='0' y='35' width='38' height='3' fill='%23c08a2e'/%3E%3C/g%3E%3Ctext x='19' y='24.5' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='20' fill='%23ffffff'%3EF%3C/text%3E%3C/svg%3E">
-  9: <meta name="description" content="Ecommerce website developer in Port Harcourt. Online stores from ₦500,000 with up to 20 products, checkout and payments, delivery options, and training.">
- 10: <link rel="canonical" href="https://fritt.org/ecommerce-website-developer-port-harcourt.html">
- 11: <meta property="og:title" content="Ecommerce Website Developer in Port Harcourt | Fritt Online Stores">
- 12: <meta property="og:description" content="Ecommerce website developer in Port Harcourt. Online stores from ₦500,000 with up to 20 products, checkout and payments, delivery options, and training.">
- 13: <meta property="og:url" content="https://fritt.org/ecommerce-website-developer-port-harcourt.html">
- 14: <meta property="og:type" content="website">
- 15: <meta property="og:image" content="https://fritt.org/og.png">
- 16: <meta property="og:image:width" content="1200">
- 17: <meta property="og:image:height" content="630">
- 18: <meta name="twitter:card" content="summary_large_image">
- 19: <meta name="twitter:image" content="https://fritt.org/og.png">
- 20: <style>
- 21: :root{
- 22:   --navy:#0f2748;--green:#1f7a4d;--gold:#c08a2e;--soft:#f5f8fb;
- 23:   --muted:#5d6b7c;--line:#e3e9f0;
- 24: }
- 25: *{box-sizing:border-box}
- 26: html{scroll-behavior:smooth}
- 27: body{margin:0;background:#fff;color:var(--navy);font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.65}
- 28: a{color:inherit}
- 29: .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
- 30: header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
- 31: .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
- 32: .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:.02em}
- 33: .logo-mark{width:38px;height:38px;border-radius:10px;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:Georgia,serif;font-weight:700;border-bottom:3px solid var(--gold)}
- 34: .logo small{display:block;font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600}
- 35: nav a.link{text-decoration:none;margin-left:22px;font-size:.92rem;font-weight:600}
- 36: .btn{display:inline-block;padding:13px 22px;border-radius:10px;text-decoration:none;font-weight:700;font-size:.94rem;border:2px solid var(--green);background:var(--green);color:#fff;transition:.2s}
- 37: .btn:hover{transform:translateY(-2px)}
- 38: .btn.alt{background:#fff;color:var(--navy);border-color:var(--navy)}
- 39: .btn.alt:hover{background:var(--navy);color:#fff}
- 40: .btn.small{padding:9px 16px;font-size:.86rem}
- 41: .hero{padding:80px 0 70px;background:radial-gradient(circle at 88% 12%,#eaf3ff 0 220px,transparent 221px),radial-gradient(circle at 8% 85%,#eaf7ef 0 170px,transparent 171px)}
- 42: .hero-grid{display:grid;gap:38px;align-items:center}
- 43: @media(min-width:880px){.hero-grid{grid-template-columns:1.2fr .8fr}}
- 44: .kicker{color:var(--gold);font-weight:800;letter-spacing:.22em;text-transform:uppercase;font-size:.76rem}
- 45: h1{font-size:clamp(2.3rem,5.8vw,4rem);line-height:1.06;letter-spacing:-.03em;margin:14px 0 18px}
- 46: h1 em{font-style:normal;color:var(--green)}
- 47: .lead{font-size:1.12rem;color:var(--muted);max-width:54ch;margin:0 0 26px}
- 48: .cta{display:flex;gap:12px;flex-wrap:wrap}
- 49: .hero-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:0 16px 44px rgba(15,39,72,.08)}
- 50: .hero-card h3{margin:0 0 12px;font-size:1.05rem}
- 51: .hero-card ul{margin:0;padding-left:20px;color:var(--muted);font-size:.94rem}
- 52: .hero-card li{margin:6px 0}
- 53: section{padding:74px 0}
- 54: .soft{background:var(--soft)}
- 55: .eyebrow{color:var(--gold);font-weight:800;letter-spacing:.22em;text-transform:uppercase;font-size:.76rem}
- 56: h2{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin:10px 0 12px;letter-spacing:-.02em}
- 57: .sub{color:var(--muted);max-width:60ch;margin:0 0 34px}
- 58: .grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
- 59: .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;transition:.2s}
- 60: .card:hover{border-color:var(--green);box-shadow:0 12px 30px rgba(15,39,72,.08);transform:translateY(-3px)}
- 61: .card .icon{font-size:1.7rem}
- 62: .card h3{margin:12px 0 6px;font-size:1.1rem}
- 63: .card p{margin:0;color:var(--muted);font-size:.95rem}
- 64: .packages{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
- 65: .package{background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px;position:relative}
- 66: .package.featured{border-color:var(--green);box-shadow:0 16px 40px rgba(31,122,77,.12)}
- 67: .badge{position:absolute;top:-13px;left:24px;background:var(--green);color:#fff;padding:5px 12px;border-radius:999px;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
- 68: .price{font-size:1.9rem;font-weight:800;line-height:1.1;margin:12px 0 2px}
- 69: .price span{font-size:.92rem;color:var(--muted);font-weight:600}
- 70: .package ul{padding-left:20px;color:var(--muted);margin:16px 0 22px}
- 71: .package li{margin:7px 0}
- 72: .portfolio{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
- 73: .project{display:block;text-decoration:none;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff;transition:.2s}
- 74: .project:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(15,39,72,.08)}
- 75: .project-top{height:140px;background:linear-gradient(135deg,var(--navy),#1f5fa8);display:grid;place-items:center;color:#fff;font-family:Georgia,serif;font-size:1.35rem}
- 76: .project:nth-child(2) .project-top{background:linear-gradient(135deg,#1f7a4d,#3aa76d)}
- 77: .project:nth-child(3) .project-top{background:linear-gradient(135deg,#8a5a1f,#c08a2e)}
- 78: .project:nth-child(4) .project-top{background:linear-gradient(135deg,#1f3a5f,#0f2748)}
- 79: .project-body{padding:18px}
- 80: .project-body small{display:inline-block;background:#eaf7ef;color:var(--green);padding:4px 10px;border-radius:999px;font-weight:800;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase}
- 81: .project-body h3{margin:10px 0 6px;font-size:1rem}
- 82: .project-body p{margin:0;color:var(--muted);font-size:.9rem}
- 83: .process{counter-reset:step}
- 84: .step{position:relative;padding:24px 24px 24px 78px;background:#fff;border:1px solid var(--line);border-radius:18px}
- 85: .step::before{counter-increment:step;content:counter(step);position:absolute;left:22px;top:22px;width:42px;height:42px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:800}
- 86: .step h3{margin:0 0 6px;font-size:1.02rem}
- 87: .step p{margin:0;color:var(--muted);font-size:.94rem}
- 88: .faq{display:grid;gap:12px}
- 89: details{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:#fff}
- 90: summary{font-weight:800;cursor:pointer;font-size:.98rem}
- 91: details p{color:var(--muted);margin:10px 0 0;font-size:.94rem}
- 92: .contact{background:var(--navy);color:#fff;border-radius:26px;padding:44px 30px;display:grid;gap:24px}
- 93: @media(min-width:820px){.contact{grid-template-columns:1.2fr .8fr;padding:52px}}
- 94: .contact p{color:rgba(255,255,255,.78);max-width:52ch;font-size:.98rem}
- 95: .contact a.btn{background:var(--gold);border-color:var(--gold);color:#1b1305}
- 96: .contact a.btn.alt{background:transparent;color:#fff;border-color:#fff}
- 97: footer{border-top:1px solid var(--line);padding:28px 22px;color:var(--muted);font-size:.88rem;text-align:center}
- 98: @media(max-width:680px){
- 99:   nav a.link{display:none}
-100:   .hero{padding:52px 0 56px}
-101:   section{padding:54px 0}
-102: }
-103: .package .addon{
-104:   font-size:.9rem;
-105:   color:var(--muted);
-106:   background:#fff8e6;
-107:   border:1px solid #f0dfb2;
-108:   padding:12px 14px;
-109:   border-radius:12px;
-110:   margin:0 0 20px;
-111: }
-112: .package .addon strong{color:var(--navy)}
-113: </style>
-114: <script type="application/ld+json">
-115: {
-116:   "@context": "https://schema.org",
-117:   "@type": "Service",
-118:   "name": "Ecommerce website development in Port Harcourt",
-119:   "url": "https://fritt.org/ecommerce-website-developer-port-harcourt.html",
-120:   "serviceType": "Ecommerce website development",
-121:   "description": "Online store development for sellers in Port Harcourt: up to 20 products, cart, checkout and payments, delivery options, and training to manage products and orders.",
-122:   "provider": {
-123:     "@type": "ProfessionalService",
-124:     "name": "Fritt",
-125:     "url": "https://fritt.org/",
-126:     "telephone": "+2349169472000"
-127:   },
-128:   "areaServed": {
-129:     "@type": "City",
-130:     "name": "Port Harcourt"
-131:   },
-132:   "offers": {
-133:     "@type": "Offer",
-134:     "name": "Ecommerce Starter",
-135:     "priceCurrency": "NGN",
-136:     "priceSpecification": {
-137:       "@type": "PriceSpecification",
-138:       "minPrice": 500000,
-139:       "priceCurrency": "NGN"
-140:     }
-141:   }
-142: }
-143: </script>
-144: </head>
-145: <body>
-146: <header>
-147:   <div class="wrap nav">
-148:     <a class="logo" href="/">
-149:       <span class="logo-mark">F</span>
-150:       <span><b>Fritt</b><small>Websites by Jordan Sede</small></span>
-151:     </a>
-152:     <nav>
-153:       <a class="link" href="/#services">Services</a>
-154:       <a class="link" href="/#packages">Packages</a>
-155:       <a class="link" href="/#work">Work</a>
-156:       <a class="link" href="/#contact">Contact</a>
-157:       <a class="btn small" href="https://wa.me/2349169472000?text=Hi%20Fritt%2C%20I%20need%20a%20website." target="_blank" rel="noopener">WhatsApp</a>
-158:     </nav>
-159:   </div>
-160: </header>
-161: 
-162: <main id="top">
-163:   <section class="hero">
-164:     <div class="wrap hero-grid">
-165:       <div>
-166:         <div class="kicker">Ecommerce · Port Harcourt</div>
-167:         <h1>Ecommerce website developer in Port Harcourt for <em>online stores.</em></h1>
-168:         <p class="lead">I’m Jordan, founder of Fritt. I build online stores for sellers in Port Harcourt, with products, checkout, payments, and delivery options set up, and training so you can run the store yourself.</p>
-169:         <div class="cta">
-170:           <a class="btn" href="https://wa.me/2349169472000?text=Hi%20Fritt%2C%20I%20need%20a%20website." target="_blank" rel="noopener">WhatsApp me SITE</a>
-171:           <a class="btn alt" href="#price">See the price</a>
-172:         </div>
-173:       </div>
-174:       <div class="hero-card">
-175:         <h3>Ecommerce Starter at a glance</h3>
-176:         <ul>
-177:           <li>From ₦500,000, fixed price</li>
-178:           <li>Up to 20 products</li>
-179:           <li>Ready in 14 to 21 working days</li>
-180:           <li>Two rounds of revisions</li>
-181:           <li>Domain and standard hosting for the first year</li>
-182:         </ul>
-183:       </div>
-184:     </div>
-185:   </section>
-186: 
-187:   <section>
-188:     <div class="wrap">
-189:       <div class="eyebrow">Why it matters</div>
-190:       <h2>Why sell online from Port Harcourt</h2>
-191:       <p class="sub">An online store lets customers browse your products and order without waiting for you to reply to every message. It keeps your products, prices, and orders in one place instead of scattered across chats and social media posts, and it is open when you are busy.</p>
-192:     </div>
-193:   </section>
-194: 
-195:   <section class="soft">
-196:     <div class="wrap">
-197:       <div class="eyebrow">What you get</div>
-198:       <h2>What the Ecommerce Starter package includes</h2>
-199:       <div class="grid">
-200:         <div class="card"><h3>Up to 20 products</h3><p>Your products set up with photos, descriptions, and prices.</p></div>
-201:         <div class="card"><h3>Cart and checkout</h3><p>Customers add items to a cart and check out on their own.</p></div>
-202:         <div class="card"><h3>Payments</h3><p>Payments set up on your own account, so customers pay online and the money goes straight to you.</p></div>
-203:         <div class="card"><h3>Delivery options</h3><p>Delivery choices built into checkout, so customers know what to expect.</p></div>
-204:         <div class="card"><h3>Training</h3><p>I show you how to add products and manage orders yourself.</p></div>
-205:         <div class="card"><h3>Domain and hosting</h3><p>Your domain and standard hosting are included for the first year. After that, you pay the renewals.</p></div>
-206:         <div class="card"><h3>Two rounds of revisions</h3><p>You review the build and we make the agreed changes, twice.</p></div>
-207:       </div>
-208:     </div>
-209:   </section>
-210: 
-211:   <section id="price">
-212:     <div class="wrap">
-213:       <div class="eyebrow">Price and timeline</div>
-214:       <h2>Online store prices in Port Harcourt</h2>
-215:       <p class="sub">A fixed starting price, stated up front.</p>
-216:       <div class="packages">
-217:         <div class="package featured">
-218:           <h3>Ecommerce Starter</h3>
-219:           <div class="price">₦500,000</div>
-220:           <p>Fixed starting price. Ready in 14 to 21 working days.</p>
-221:           <p class="addon">Final quote depends on your products and features. I send a short written scope, timeline, and fixed price before any work begins. Optional monthly maintenance from <strong>₦25,000</strong> covers updates, backups, security, and small edits. Domain and hosting renewals after the first year are paid separately.</p>
-222:           <a class="btn" href="https://wa.me/2349169472000?text=Hi%20Fritt%2C%20I%20want%20the%20Ecommerce%20Starter%20package." target="_blank" rel="noopener">Start Ecommerce Store</a>
-223:         </div>
-224:       </div>
-225:       <p class="sub" style="margin-top:22px">Need a business website instead of a store? See <a href="/website-design-port-harcourt.html">website design in Port Harcourt</a>, from ₦300,000.</p>
-226:     </div>
-227:   </section>
-228: 
-229:   <section class="soft">
-230:     <div class="wrap">
-231:       <div class="eyebrow">Is it right for you</div>
-232:       <h2>Who the Ecommerce Starter suits</h2>
-233:       <p class="sub">It suits sellers who are ready to take orders online, with a first range of up to 20 products. If you need more products or extra features, message me what you have in mind and I will quote it separately. Payments run through your own account with Flutterwave, Paystack, or Stripe where your business is eligible. Read <a href="/how-to-accept-payments-on-a-nigerian-website.html">how to accept payments on a Nigerian website</a>, or compare <a href="/shopify-vs-custom-built-store-nigeria.html">Shopify and a custom built store</a>.</p>
-234:     </div>
-235:   </section>
-236: 
-237:   <section>
-238:     <div class="wrap">
-239:       <div class="eyebrow">Process</div>
-240:       <h2>How it works</h2>
-241:       <div class="process" style="display:grid;gap:14px;margin-top:24px">
-242:         <div class="step"><h3>Message me</h3><p>Tell me what you sell and how you want customers to order.</p></div>
-243:         <div class="step"><h3>Scope and price</h3><p>I send a short written scope, timeline, and fixed price.</p></div>
-244:         <div class="step"><h3>Build and review</h3><p>I build the store, you review it, and we do the agreed revisions.</p></div>
-245:         <div class="step"><h3>Launch and training</h3><p>I launch the store, train you to manage it, and stay available for 30 days.</p></div>
-246:       </div>
-247:       <p class="sub" style="margin-top:22px">Want to see more of what I have built? Visit the <a href="/#work">work section</a> on the homepage.</p>
-248:     </div>
-249:   </section>
-250: 
-251:   <section id="contact" class="soft">
-252:     <div class="wrap">
-253:       <div class="contact">
-254:         <div>
-255:           <div class="eyebrow">Contact</div>
-256:           <h2>Ready to open your online store?</h2>
-257:           <p>Message me on WhatsApp. Tell me what you sell and roughly how many products you have, and I will reply with the next steps.</p>
-258:           <div class="cta">
-259:             <a class="btn" href="https://wa.me/2349169472000?text=Hi%20Fritt%2C%20I%20need%20a%20website." target="_blank" rel="noopener">WhatsApp +234 916 947 2000</a>
-260:             <a class="btn alt" href="tel:+2349169472000">Call</a>
-261:           </div>
-262:         </div>
-263:         <div>
-264:           <p><strong>Fritt</strong><br>Founded by Jordan Sede<br>Port Harcourt, Nigeria<br>Working locally and remotely.</p>
-265:         </div>
-266:       </div>
-267:     </div>
-268:   </section>
-269: </main>
-270: 
-271: <footer>
-272:   <div class="wrap">© <span id="yr"></span> Fritt. <a href="/">Back to the homepage</a></div>
-273: </footer>
-274: <script>document.getElementById("yr").textContent = new Date().getFullYear();</script>
-275: </body>
-276: </html>
+  8: <link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg">
+  9: <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+ 10: <link rel="icon" href="/favicon.ico" sizes="any">
+ 11: <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+ 12: <link rel="manifest" href="/site.webmanifest">
+ 13: <meta name="theme-color" content="#0f2748">
+ 14: <meta name="description" content="Ecommerce website developer in Port Harcourt. Online stores from ₦500,000 with up to 20 products, checkout and payments, delivery options, and training.">
+ 15: <link rel="canonical" href="https://fritt.org/ecommerce-website-developer-port-harcourt.html">
+ 16: <meta property="og:title" content="Ecommerce Website Developer in Port Harcourt | Fritt Online Stores">
+ 17: <meta property="og:site_name" content="Fritt">
+ 18: <meta property="og:description" content="Ecommerce website developer in Port Harcourt. Online stores from ₦500,000 with up to 20 products, checkout and payments, delivery options, and training.">
+ 19: <meta name="twitter:title" content="Ecommerce Website Developer in Port Harcourt | Fritt Online Stores">
+ 20: <meta name="twitter:description" content="Ecommerce website developer in Port Harcourt. Online stores from ₦500,000 with up to 20 products, checkout and payments, delivery options, and training.">
+ 21: <meta property="og:url" content="https://fritt.org/ecommerce-website-developer-port-harcourt.html">
+ 22: <meta property="og:type" content="website">
+ 23: <meta property="og:image" content="https://fritt.org/og.png">
+ 24: <meta property="og:image:width" content="1200">
+ 25: <meta property="og:image:height" content="630">
+ 26: <meta property="og:image:alt" content="Fritt — business websites and ecommerce stores">
+ 27: <meta name="twitter:card" content="summary_large_image">
+ 28: <meta name="twitter:image" content="https://fritt.org/og.png">
+ 29: <style>
+ 30: :root{
+ 31:   --navy:#0f2748;--green:#1f7a4d;--gold:#c08a2e;--soft:#f5f8fb;
+ 32:   --muted:#5d6b7c;--line:#e3e9f0;
+ 33: }
+ 34: *{box-sizing:border-box}
+ 35: html{scroll-behavior:smooth}
+ 36: body{margin:0;background:#fff;color:var(--navy);font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.65}
+ 37: a{color:inherit}
+ 38: .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+ 39: header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+ 40: .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+ 41: .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:.02em}
+ 42: .logo-mark{width:38px;height:38px;border-radius:10px;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:Georgia,serif;font-weight:700;border-bottom:3px solid var(--gold)}
+ 43: .logo small{display:block;font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600}
+ 44: nav a.link{text-decoration:none;margin-left:22px;font-size:.92rem;font-weight:600}
+ 45: .btn{display:inline-block;padding:13px 22px;border-radius:10px;text-decoration:none;font-weight:700;font-size:.94rem;border:2px solid var(--green);background:var(--green);color:#fff;transition:.2s}
+ 46: .btn:hover{transform:translateY(-2px)}
+ 47: .btn.alt{background:#fff;color:var(--navy);border-color:var(--navy)}
+ 48: .btn.alt:hover{background:var(--navy);color:#fff}
+ 49: .btn.small{padding:9px 16px;font-size:.86rem}
+ 50: .hero{padding:80px 0 70px;background:radial-gradient(circle at 88% 12%,#eaf3ff 0 220px,transparent 221px),radial-gradient(circle at 8% 85%,#eaf7ef 0 170px,transparent 171px)}
+ 51: .hero-grid{display:grid;gap:38px;align-items:center}
+ 52: @media(min-width:880px){.hero-grid{grid-template-columns:1.2fr .8fr}}
+ 53: .kicker{color:var(--gold);font-weight:800;letter-spacing:.22em;text-transform:uppercase;font-size:.76rem}
+ 54: h1{font-size:clamp(2.3rem,5.8vw,4rem);line-height:1.06;letter-spacing:-.03em;margin:14px 0 18px}
+ 55: h1 em{font-style:normal;color:var(--green)}
+ 56: .lead{font-size:1.12rem;color:var(--muted);max-width:54ch;margin:0 0 26px}
+ 57: .cta{display:flex;gap:12px;flex-wrap:wrap}
+ 58: .hero-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:0 16px 44px rgba(15,39,72,.08)}
+ 59: .hero-card h3{margin:0 0 12px;font-size:1.05rem}
+ 60: .hero-card ul{margin:0;padding-left:20px;color:var(--muted);font-size:.94rem}
+ 61: .hero-card li{margin:6px 0}
+ 62: section{padding:74px 0}
+ 63: .soft{background:var(--soft)}
+ 64: .eyebrow{color:var(--gold);font-weight:800;letter-spacing:.22em;text-transform:uppercase;font-size:.76rem}
+ 65: h2{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin:10px 0 12px;letter-spacing:-.02em}
+ 66: .sub{color:var(--muted);max-width:60ch;margin:0 0 34px}
+ 67: .grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+ 68: .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;transition:.2s}
+ 69: .card:hover{border-color:var(--green);box-shadow:0 12px 30px rgba(15,39,72,.08);transform:translateY(-3px)}
+ 70: .card .icon{font-size:1.7rem}
+ 71: .card h3{margin:12px 0 6px;font-size:1.1rem}
+ 72: .card p{margin:0;color:var(--muted);font-size:.95rem}
+ 73: .packages{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+ 74: .package{background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px;position:relative}
+ 75: .package.featured{border-color:var(--green);box-shadow:0 16px 40px rgba(31,122,77,.12)}
+ 76: .badge{position:absolute;top:-13px;left:24px;background:var(--green);color:#fff;padding:5px 12px;border-radius:999px;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+ 77: .price{font-size:1.9rem;font-weight:800;line-height:1.1;margin:12px 0 2px}
+ 78: .price span{font-size:.92rem;color:var(--muted);font-weight:600}
+ 79: .package ul{padding-left:20px;color:var(--muted);margin:16px 0 22px}
+ 80: .package li{margin:7px 0}
+ 81: .portfolio{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+ 82: .project{display:block;text-decoration:none;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff;transition:.2s}
+ 83: .project:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(15,39,72,.08)}
+ 84: .project-top{height:140px;background:linear-gradient(135deg,var(--navy),#1f5fa8);display:grid;place-items:center;color:#fff;font-family:Georgia,serif;font-size:1.35rem}
+ 85: .project:nth-child(2) .project-top{background:linear-gradient(135deg,#1f7a4d,#3aa76d)}
+ 86: .project:nth-child(3) .project-top{background:linear-gradient(135deg,#8a5a1f,#c08a2e)}
+ 87: .project:nth-child(4) .project-top{background:linear-gradient(135deg,#1f3a5f,#0f2748)}
+ 88: .project-body{padding:18px}
+ 89: .project-body small{display:inline-block;background:#eaf7ef;color:var(--green);padding:4px 10px;border-radius:999px;font-weight:800;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase}
+ 90: .project-body h3{margin:10px 0 6px;font-size:1rem}
+ 91: .project-body p{margin:0;color:var(--muted);font-size:.9rem}
+ 92: .process{counter-reset:step}
+ 93: .step{position:relative;padding:24px 24px 24px 78px;background:#fff;border:1px solid var(--line);border-radius:18px}
+ 94: .step::before{counter-increment:step;content:counter(step);position:absolute;left:22px;top:22px;width:42px;height:42px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:800}
+ 95: .step h3{margin:0 0 6px;font-size:1.02rem}
+ 96: .step p{margin:0;color:var(--muted);font-size:.94rem}
+ 97: .faq{display:grid;gap:12px}
+ 98: details{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:#fff}
+ 99: summary{font-weight:800;cursor:pointer;font-size:.98rem}
+100: details p{color:var(--muted);margin:10px 0 0;font-size:.94rem}
+101: .contact{background:var(--navy);color:#fff;border-radius:26px;padding:44px 30px;display:grid;gap:24px}
+102: @media(min-width:820px){.contact{grid-template-columns:1.2fr .8fr;padding:52px}}
+103: .contact p{color:rgba(255,255,255,.78);max-width:52ch;font-size:.98rem}
+104: .contact a.btn{background:var(--gold);border-color:var(--gold);color:#1b1305}
+105: .contact a.btn.alt{background:transparent;color:#fff;border-color:#fff}
+106: footer{border-top:1px solid var(--line);padding:28px 22px;color:var(--muted);font-size:.88rem;text-align:center}
+107: footer .frittLinks{margin-top:8px}
+108: footer .frittLinks a{text-decoration:none;font-weight:600}
+109: @media(max-width:680px){
+110:   nav a.link{display:none}
+111:   .hero{padding:52px 0 56px}
+112:   section{padding:54px 0}
+113: }
+114: .package .addon{
+115:   font-size:.9rem;
+116:   color:var(--muted);
+117:   background:#fff8e6;
+118:   border:1px solid #f0dfb2;
+119:   padding:12px 14px;
+120:   border-radius:12px;
+121:   margin:0 0 20px;
+122: }
+123: .package .addon strong{color:var(--navy)}
+124: </style>
+125: <script type="application/ld+json">
+126: {
+127:   "@context": "https://schema.org",
+128:   "@type": "Service",
+129:   "name": "Ecommerce website development in Port Harcourt",
+130:   "url": "https://fritt.org/ecommerce-website-developer-port-harcourt.html",
+131:   "serviceType": "Ecommerce website development",
+132:   "description": "Online store development for sellers in Port Harcourt: up to 20 products, cart, checkout and payments, delivery options, and training to manage products and orders.",
+133:   "provider": {
+134:     "@type": "ProfessionalService",
+135:     "name": "Fritt",
+136:     "url": "https://fritt.org/",
+137:     "telephone": "+2349169472000"
+138:   },
+139:   "areaServed": {
+140:     "@type": "City",
+141:     "name": "Port Harcourt"
+142:   },
+143:   "offers": {
+144:     "@type": "Offer",
+145:     "name": "Ecommerce Starter",
+146:     "priceCurrency": "NGN",
+147:     "priceSpecification": {
+148:       "@type": "PriceSpecification",
+149:       "minPrice": 500000,
+150:       "priceCurrency": "NGN"
+151:     }
+152:   }
+153: }
+154: </script>
+155: </head>
+156: <body>
+157: <header>
+158:   <div class="wrap nav">
+159:     <a class="logo" href="/">
+160:       <span class="logo-mark">F</span>
+161:       <span><b>Fritt</b><small>Websites by Jordan Sede</small></span>
+162:     </a>
+163:     <nav>
+164:       <a class="link" href="/#services">Services</a>
+165:       <a class="link" href="/#packages">Packages</a>
+166:       <a class="link" href="/#work">Work</a>
+167:       <a class="link" href="/#contact">Contact</a>
+168:       <a class="btn small" href="https://wa.me/2349169472000?text=Hi%20Fritt%2C%20I%20need%20a%20website." target="_blank" rel="noopener">WhatsApp</a>
+169:     </nav>
+170:   </div>
+171: </header>
+172: 
+173: <main id="top">
+174:   <section class="hero">
+175:     <div class="wrap hero-grid">
+176:       <div>
+177:         <div class="kicker">Ecommerce · Port Harcourt</div>
+178:         <h1>Ecommerce website developer in Port Harcourt for <em>online stores.</em></h1>
+179:         <p class="lead">I’m Jordan, founder of Fritt. I build online stores for sellers in Port Harcourt, with products, checkout, payments, and delivery options set up, and training so you can run the store yourself.</p>
+180:         <div class="cta">
+181:           <a class="btn" href="https://wa.me/2349169472000?text=Hi%20Fritt%2C%20I%20need%20a%20website." target="_blank" rel="noopener">WhatsApp me</a>
+182:           <a class="btn alt" href="#price">See the price</a>
+183:         </div>
+184:       </div>
+185:       <div class="hero-card">
+186:         <h3>Ecommerce Starter at a glance</h3>
+187:         <ul>
+188:           <li>From ₦500,000, fixed price</li>
+189:           <li>Up to 20 products</li>
+190:           <li>Ready in 14 to 21 working days</li>
+191:           <li>Two rounds of revisions</li>
+192:           <li>Domain and standard hosting for the first year</li>
+193:         </ul>
+194:       </div>
+195:     </div>
+196:   </section>
+197: 
+198:   <section>
+199:     <div class="wrap">
+200:       <div class="eyebrow">Why it matters</div>
+201:       <h2>Why sell online from Port Harcourt</h2>
+202:       <p class="sub">An online store lets customers browse your products and order without waiting for you to reply to every message. It keeps your products, prices, and orders in one place instead of scattered across chats and social media posts, and it is open when you are busy.</p>
+203:     </div>
+204:   </section>
+205: 
+206:   <section class="soft">
+207:     <div class="wrap">
+208:       <div class="eyebrow">What you get</div>
+209:       <h2>What the Ecommerce Starter package includes</h2>
+210:       <div class="grid">
+211:         <div class="card"><h3>Up to 20 products</h3><p>Your products set up with photos, descriptions, and prices.</p></div>
+212:         <div class="card"><h3>Cart and checkout</h3><p>Customers add items to a cart and check out on their own.</p></div>
+213:         <div class="card"><h3>Payments</h3><p>Payments set up on your own account, so customers pay online and the money goes straight to you.</p></div>
+214:         <div class="card"><h3>Delivery options</h3><p>Delivery choices built into checkout, so customers know what to expect.</p></div>
+215:         <div class="card"><h3>Training</h3><p>I show you how to add products and manage orders yourself.</p></div>
+216:         <div class="card"><h3>Domain and hosting</h3><p>Your domain and standard hosting are included for the first year. After that, you pay the renewals.</p></div>
+217:         <div class="card"><h3>Two rounds of revisions</h3><p>You review the build and we make the agreed changes, twice.</p></div>
+218:       </div>
+219:     </div>
+220:   </section>
+221: 
+222:   <section id="price">
+223:     <div class="wrap">
+224:       <div class="eyebrow">Price and timeline</div>
+225:       <h2>Online store prices in Port Harcourt</h2>
+226:       <p class="sub">A fixed starting price, stated up front.</p>
+227:       <div class="packages">
+228:         <div class="package featured">
+229:           <h3>Ecommerce Starter</h3>
+230:           <div class="price">₦500,000</div>
+231:           <p>Fixed starting price. Ready in 14 to 21 working days.</p>
+232:           <p class="addon">Final quote depends on your products and features. I send a short written scope, timeline, and fixed price before any work begins. Optional monthly maintenance from <strong>₦25,000</strong> covers updates, backups, security, and small edits. Domain and hosting renewals after the first year are paid separately.</p>
+233:           <a class="btn" href="https://wa.me/2349169472000?text=Hi%20Fritt%2C%20I%20want%20the%20Ecommerce%20Starter%20package." target="_blank" rel="noopener">Start Ecommerce Store</a>
+234:         </div>
+235:       </div>
+236:       <p class="sub" style="margin-top:22px">Need a business website instead of a store? See <a href="/website-design-port-harcourt.html">website design in Port Harcourt</a>, from ₦300,000.</p>
+237:     </div>
+238:   </section>
+239: 
+240:   <section class="soft">
+241:     <div class="wrap">
+242:       <div class="eyebrow">Is it right for you</div>
+243:       <h2>Who the Ecommerce Starter suits</h2>
+244:       <p class="sub">It suits sellers who are ready to take orders online, with a first range of up to 20 products. If you need more products or extra features, message me what you have in mind and I will quote it separately. Payments run through your own account with Flutterwave, Paystack, or Stripe where your business is eligible. Read <a href="/how-to-accept-payments-on-a-nigerian-website.html">how to accept payments on a Nigerian website</a>, or compare <a href="/shopify-vs-custom-built-store-nigeria.html">Shopify and a custom built store</a>.</p>
+245:     </div>
+246:   </section>
+247: 
+248:   <section>
+249:     <div class="wrap">
+250:       <div class="eyebrow">Process</div>
+251:       <h2>How it works</h2>
+252:       <div class="process" style="display:grid;gap:14px;margin-top:24px">
+253:         <div class="step"><h3>Message me</h3><p>Tell me what you sell and how you want customers to order.</p></div>
+254:         <div class="step"><h3>Scope and price</h3><p>I send a short written scope, timeline, and fixed price.</p></div>
+255:         <div class="step"><h3>Build and review</h3><p>I build the store, you review it, and we do the agreed revisions.</p></div>
+256:         <div class="step"><h3>Launch and training</h3><p>I launch the store, train you to manage it, and stay available for 30 days.</p></div>
+257:       </div>
+258:       <p class="sub" style="margin-top:22px">Want to see more of what I have built? Visit the <a href="/#work">work section</a> on the homepage.</p>
+259:     </div>
+260:   </section>
+261: 
+262:   <section id="contact" class="soft">
+263:     <div class="wrap">
+264:       <div class="contact">
+265:         <div>
+266:           <div class="eyebrow">Contact</div>
+267:           <h2>Ready to open your online store?</h2>
+268:           <p>Message me on WhatsApp. Tell me what you sell and roughly how many products you have, and I will reply with the next steps.</p>
+269:           <div class="cta">
+270:             <a class="btn" href="https://wa.me/2349169472000?text=Hi%20Fritt%2C%20I%20need%20a%20website." target="_blank" rel="noopener">WhatsApp +234 916 947 2000</a>
+271:             <a class="btn alt" href="tel:+2349169472000">Call</a>
+272:           </div>
+273:         </div>
+274:         <div>
+275:           <p><strong>Fritt</strong><br>Founded by Jordan Sede<br>Port Harcourt, Nigeria<br>Working locally and remotely.</p>
+276:         </div>
+277:       </div>
+278:     </div>
+279:   </section>
+280: </main>
+281: 
+282: <footer>
+283:   <div class="wrap">
+284:     © <span id="yr"></span> Fritt. <a href="/">Back to the homepage</a>
+285:     <div class="frittLinks">
+286:       <a href="https://fritt.org">Fritt</a> ·
+287:       <a href="https://tracker.fritt.org">Fritt Tracker</a> ·
+288:       <a href="https://roastroom.fritt.org">The Roast Room</a>
+289:     </div>
+290:   </div>
+291: </footer>
+292: <script>document.getElementById("yr").textContent = new Date().getFullYear();</script>
+293: </body>
+294: </html>
+
+================
+File: favicon.svg
+================
+1: <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180"><metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description><dc:creator>RealFaviconGenerator</dc:creator><dc:source>https://realfavicongenerator.net</dc:source></rdf:Description></rdf:RDF></metadata><rect width="180" height="180" fill="#0f2748"></rect><rect x="0" y="166" width="180" height="14" fill="#c08a2e"></rect><text x="90" y="116" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="95" fill="#ffffff">F</text></svg>
 
 ================
 File: how-much-does-a-website-cost-in-nigeria.html
@@ -2209,6 +2330,33 @@ File: shopify-vs-custom-built-store-nigeria.html
 225: </html>
 
 ================
+File: site.webmanifest
+================
+ 1: {
+ 2:   "name": "Fritt",
+ 3:   "short_name": "Fritt",
+ 4:   "start_url": "/",
+ 5:   "scope": "/",
+ 6:   "icons": [
+ 7:     {
+ 8:       "src": "/web-app-manifest-192x192.png",
+ 9:       "sizes": "192x192",
+10:       "type": "image/png",
+11:       "purpose": "maskable"
+12:     },
+13:     {
+14:       "src": "/web-app-manifest-512x512.png",
+15:       "sizes": "512x512",
+16:       "type": "image/png",
+17:       "purpose": "maskable"
+18:     }
+19:   ],
+20:   "theme_color": "#0f2748",
+21:   "background_color": "#ffffff",
+22:   "display": "standalone"
+23: }
+
+================
 File: website-design-for-small-businesses-nigeria.html
 ================
   1: <!DOCTYPE html>
@@ -2520,292 +2668,310 @@ File: website-design-port-harcourt.html
   5: <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   6: <meta name="color-scheme" content="light">
   7: <title>Website Design in Port Harcourt for Small Businesses | Fritt</title>
-  8: <link rel="icon" type="image/svg+xml" sizes="any" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 38 38'%3E%3Cdefs%3E%3CclipPath id='c'%3E%3Crect width='38' height='38' rx='10'/%3E%3C/clipPath%3E%3C/defs%3E%3Cg clip-path='url(%23c)'%3E%3Crect width='38' height='38' fill='%230f2748'/%3E%3Crect x='0' y='35' width='38' height='3' fill='%23c08a2e'/%3E%3C/g%3E%3Ctext x='19' y='24.5' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='20' fill='%23ffffff'%3EF%3C/text%3E%3C/svg%3E">
-  9: <meta name="description" content="Professional website design in Port Harcourt for small businesses. Business websites from ₦300,000, ready in 7 to 10 working days, with training and WhatsApp buttons.">
- 10: <link rel="canonical" href="https://fritt.org/website-design-port-harcourt.html">
- 11: <meta property="og:title" content="Website Design in Port Harcourt for Small Businesses | Fritt">
- 12: <meta property="og:description" content="Professional website design in Port Harcourt for small businesses. Business websites from ₦300,000, ready in 7 to 10 working days, with training and WhatsApp buttons.">
- 13: <meta property="og:url" content="https://fritt.org/website-design-port-harcourt.html">
- 14: <meta property="og:type" content="website">
- 15: <meta property="og:image" content="https://fritt.org/og.png">
- 16: <meta property="og:image:width" content="1200">
- 17: <meta property="og:image:height" content="630">
- 18: <meta name="twitter:card" content="summary_large_image">
- 19: <meta name="twitter:image" content="https://fritt.org/og.png">
- 20: <style>
- 21: :root{
- 22:   --navy:#0f2748;--green:#1f7a4d;--gold:#c08a2e;--soft:#f5f8fb;
- 23:   --muted:#5d6b7c;--line:#e3e9f0;
- 24: }
- 25: *{box-sizing:border-box}
- 26: html{scroll-behavior:smooth}
- 27: body{margin:0;background:#fff;color:var(--navy);font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.65}
- 28: a{color:inherit}
- 29: .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
- 30: header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
- 31: .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
- 32: .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:.02em}
- 33: .logo-mark{width:38px;height:38px;border-radius:10px;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:Georgia,serif;font-weight:700;border-bottom:3px solid var(--gold)}
- 34: .logo small{display:block;font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600}
- 35: nav a.link{text-decoration:none;margin-left:22px;font-size:.92rem;font-weight:600}
- 36: .btn{display:inline-block;padding:13px 22px;border-radius:10px;text-decoration:none;font-weight:700;font-size:.94rem;border:2px solid var(--green);background:var(--green);color:#fff;transition:.2s}
- 37: .btn:hover{transform:translateY(-2px)}
- 38: .btn.alt{background:#fff;color:var(--navy);border-color:var(--navy)}
- 39: .btn.alt:hover{background:var(--navy);color:#fff}
- 40: .btn.small{padding:9px 16px;font-size:.86rem}
- 41: .hero{padding:80px 0 70px;background:radial-gradient(circle at 88% 12%,#eaf3ff 0 220px,transparent 221px),radial-gradient(circle at 8% 85%,#eaf7ef 0 170px,transparent 171px)}
- 42: .hero-grid{display:grid;gap:38px;align-items:center}
- 43: @media(min-width:880px){.hero-grid{grid-template-columns:1.2fr .8fr}}
- 44: .kicker{color:var(--gold);font-weight:800;letter-spacing:.22em;text-transform:uppercase;font-size:.76rem}
- 45: h1{font-size:clamp(2.3rem,5.8vw,4rem);line-height:1.06;letter-spacing:-.03em;margin:14px 0 18px}
- 46: h1 em{font-style:normal;color:var(--green)}
- 47: .lead{font-size:1.12rem;color:var(--muted);max-width:54ch;margin:0 0 26px}
- 48: .cta{display:flex;gap:12px;flex-wrap:wrap}
- 49: .hero-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:0 16px 44px rgba(15,39,72,.08)}
- 50: .hero-card h3{margin:0 0 12px;font-size:1.05rem}
- 51: .hero-card ul{margin:0;padding-left:20px;color:var(--muted);font-size:.94rem}
- 52: .hero-card li{margin:6px 0}
- 53: section{padding:74px 0}
- 54: .soft{background:var(--soft)}
- 55: .eyebrow{color:var(--gold);font-weight:800;letter-spacing:.22em;text-transform:uppercase;font-size:.76rem}
- 56: h2{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin:10px 0 12px;letter-spacing:-.02em}
- 57: .sub{color:var(--muted);max-width:60ch;margin:0 0 34px}
- 58: .grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
- 59: .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;transition:.2s}
- 60: .card:hover{border-color:var(--green);box-shadow:0 12px 30px rgba(15,39,72,.08);transform:translateY(-3px)}
- 61: .card .icon{font-size:1.7rem}
- 62: .card h3{margin:12px 0 6px;font-size:1.1rem}
- 63: .card p{margin:0;color:var(--muted);font-size:.95rem}
- 64: .packages{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
- 65: .package{background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px;position:relative}
- 66: .package.featured{border-color:var(--green);box-shadow:0 16px 40px rgba(31,122,77,.12)}
- 67: .badge{position:absolute;top:-13px;left:24px;background:var(--green);color:#fff;padding:5px 12px;border-radius:999px;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
- 68: .price{font-size:1.9rem;font-weight:800;line-height:1.1;margin:12px 0 2px}
- 69: .price span{font-size:.92rem;color:var(--muted);font-weight:600}
- 70: .package ul{padding-left:20px;color:var(--muted);margin:16px 0 22px}
- 71: .package li{margin:7px 0}
- 72: .portfolio{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
- 73: .project{display:block;text-decoration:none;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff;transition:.2s}
- 74: .project:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(15,39,72,.08)}
- 75: .project-top{height:140px;background:linear-gradient(135deg,var(--navy),#1f5fa8);display:grid;place-items:center;color:#fff;font-family:Georgia,serif;font-size:1.35rem}
- 76: .project:nth-child(2) .project-top{background:linear-gradient(135deg,#1f7a4d,#3aa76d)}
- 77: .project:nth-child(3) .project-top{background:linear-gradient(135deg,#8a5a1f,#c08a2e)}
- 78: .project:nth-child(4) .project-top{background:linear-gradient(135deg,#1f3a5f,#0f2748)}
- 79: .project-body{padding:18px}
- 80: .project-body small{display:inline-block;background:#eaf7ef;color:var(--green);padding:4px 10px;border-radius:999px;font-weight:800;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase}
- 81: .project-body h3{margin:10px 0 6px;font-size:1rem}
- 82: .project-body p{margin:0;color:var(--muted);font-size:.9rem}
- 83: .process{counter-reset:step}
- 84: .step{position:relative;padding:24px 24px 24px 78px;background:#fff;border:1px solid var(--line);border-radius:18px}
- 85: .step::before{counter-increment:step;content:counter(step);position:absolute;left:22px;top:22px;width:42px;height:42px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:800}
- 86: .step h3{margin:0 0 6px;font-size:1.02rem}
- 87: .step p{margin:0;color:var(--muted);font-size:.94rem}
- 88: .faq{display:grid;gap:12px}
- 89: details{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:#fff}
- 90: summary{font-weight:800;cursor:pointer;font-size:.98rem}
- 91: details p{color:var(--muted);margin:10px 0 0;font-size:.94rem}
- 92: .contact{background:var(--navy);color:#fff;border-radius:26px;padding:44px 30px;display:grid;gap:24px}
- 93: @media(min-width:820px){.contact{grid-template-columns:1.2fr .8fr;padding:52px}}
- 94: .contact p{color:rgba(255,255,255,.78);max-width:52ch;font-size:.98rem}
- 95: .contact a.btn{background:var(--gold);border-color:var(--gold);color:#1b1305}
- 96: .contact a.btn.alt{background:transparent;color:#fff;border-color:#fff}
- 97: footer{border-top:1px solid var(--line);padding:28px 22px;color:var(--muted);font-size:.88rem;text-align:center}
- 98: @media(max-width:680px){
- 99:   nav a.link{display:none}
-100:   .hero{padding:52px 0 56px}
-101:   section{padding:54px 0}
-102: }
-103: .package .addon{
-104:   font-size:.9rem;
-105:   color:var(--muted);
-106:   background:#fff8e6;
-107:   border:1px solid #f0dfb2;
-108:   padding:12px 14px;
-109:   border-radius:12px;
-110:   margin:0 0 20px;
-111: }
-112: .package .addon strong{color:var(--navy)}
-113: </style>
-114: <script type="application/ld+json">
-115: {
-116:   "@context": "https://schema.org",
-117:   "@type": "Service",
-118:   "name": "Website design in Port Harcourt",
-119:   "url": "https://fritt.org/website-design-port-harcourt.html",
-120:   "serviceType": "Website design",
-121:   "description": "Business website design for small businesses in Port Harcourt: up to 5 pages, mobile responsive, contact form with WhatsApp buttons, Google Maps, basic SEO, and training.",
-122:   "provider": {
-123:     "@type": "ProfessionalService",
-124:     "name": "Fritt",
-125:     "url": "https://fritt.org/",
-126:     "telephone": "+2349169472000"
-127:   },
-128:   "areaServed": {
-129:     "@type": "City",
-130:     "name": "Port Harcourt"
-131:   },
-132:   "offers": {
-133:     "@type": "Offer",
-134:     "name": "Business Website",
-135:     "priceCurrency": "NGN",
-136:     "priceSpecification": {
-137:       "@type": "PriceSpecification",
-138:       "minPrice": 300000,
-139:       "priceCurrency": "NGN"
-140:     }
-141:   }
-142: }
-143: </script>
-144: </head>
-145: <body>
-146: <header>
-147:   <div class="wrap nav">
-148:     <a class="logo" href="/">
-149:       <span class="logo-mark">F</span>
-150:       <span><b>Fritt</b><small>Websites by Jordan Sede</small></span>
-151:     </a>
-152:     <nav>
-153:       <a class="link" href="/#services">Services</a>
-154:       <a class="link" href="/#packages">Packages</a>
-155:       <a class="link" href="/#work">Work</a>
-156:       <a class="link" href="/#contact">Contact</a>
-157:       <a class="btn small" href="https://wa.me/2349169472000?text=Hi%20Fritt%2C%20I%20need%20a%20website." target="_blank" rel="noopener">WhatsApp</a>
-158:     </nav>
-159:   </div>
-160: </header>
-161: 
-162: <main id="top">
-163:   <section class="hero">
-164:     <div class="wrap hero-grid">
-165:       <div>
-166:         <div class="kicker">Website design · Port Harcourt</div>
-167:         <h1>Website design in Port Harcourt for <em>small businesses.</em></h1>
-168:         <p class="lead">I’m Jordan, founder of Fritt. I design and build business websites for small businesses in Port Harcourt, with a fixed price, a clear timeline, and a site you can edit yourself.</p>
-169:         <div class="cta">
-170:           <a class="btn" href="https://wa.me/2349169472000?text=Hi%20Fritt%2C%20I%20need%20a%20website." target="_blank" rel="noopener">WhatsApp me SITE</a>
-171:           <a class="btn alt" href="#price">See the price</a>
-172:         </div>
-173:       </div>
-174:       <div class="hero-card">
-175:         <h3>Business Website at a glance</h3>
-176:         <ul>
-177:           <li>From ₦300,000, fixed price</li>
-178:           <li>Up to 5 pages</li>
-179:           <li>Ready in 7 to 10 working days</li>
-180:           <li>Training included</li>
-181:           <li>Domain and standard hosting for the first year</li>
-182:         </ul>
-183:       </div>
-184:     </div>
-185:   </section>
-186: 
-187:   <section>
-188:     <div class="wrap">
-189:       <div class="eyebrow">Why it matters</div>
-190:       <h2>Why your Port Harcourt business needs a website</h2>
-191:       <p class="sub">Customers search on their phones before they call or visit. A clear website with your services, your location, and a WhatsApp button helps them trust you and reach you in one tap. Without one, you depend on word of mouth and social media pages you do not fully control. Not sure yet? Read <a href="/do-small-businesses-in-port-harcourt-need-a-website.html">do small businesses in Port Harcourt need a website</a>.</p>
-192:     </div>
-193:   </section>
-194: 
-195:   <section class="soft">
-196:     <div class="wrap">
-197:       <div class="eyebrow">What you get</div>
-198:       <h2>What the Business Website package includes</h2>
-199:       <div class="grid">
-200:         <div class="card"><h3>Up to 5 pages</h3><p>Enough for your home page, about, services, gallery, and contact details.</p></div>
-201:         <div class="card"><h3>Mobile responsive design</h3><p>Your site looks right on phones, tablets, and computers.</p></div>
-202:         <div class="card"><h3>Contact form and WhatsApp</h3><p>Visitors can message you, call you, or send an enquiry in one tap.</p></div>
-203:         <div class="card"><h3>Google Maps and basic SEO</h3><p>Customers can find your location, and Google can understand what you offer.</p></div>
-204:         <div class="card"><h3>One round of revisions</h3><p>You review the build and we make the agreed changes.</p></div>
-205:         <div class="card"><h3>Training</h3><p>I show you how to edit your content yourself.</p></div>
-206:         <div class="card"><h3>Domain and hosting</h3><p>Your domain and standard hosting are included for the first year. After that, you pay the renewals.</p></div>
-207:       </div>
-208:     </div>
-209:   </section>
-210: 
-211:   <section id="price">
-212:     <div class="wrap">
-213:       <div class="eyebrow">Price and timeline</div>
-214:       <h2>Website design prices in Port Harcourt</h2>
-215:       <p class="sub">Most developers hide their prices. I do not. See <a href="/how-much-does-a-website-cost-in-nigeria.html">how much a website costs in Nigeria</a> for the full picture.</p>
-216:       <div class="packages">
-217:         <div class="package featured">
-218:           <h3>Business Website</h3>
-219:           <div class="price">₦300,000</div>
-220:           <p>Fixed starting price. Ready in 7 to 10 working days.</p>
-221:           <p class="addon">Final quote depends on pages and features. I send a short written scope, timeline, and fixed price before any work begins. Optional monthly maintenance from <strong>₦25,000</strong> covers updates, backups, security, and small edits. Domain and hosting renewals after the first year are paid separately.</p>
-222:           <a class="btn" href="https://wa.me/2349169472000?text=Hi%20Fritt%2C%20I%20want%20the%20Business%20Website%20package." target="_blank" rel="noopener">Start Business Website</a>
-223:         </div>
-224:       </div>
-225:       <p class="sub" style="margin-top:22px">Selling products online? See <a href="/ecommerce-website-developer-port-harcourt.html">ecommerce website development in Port Harcourt</a>, from ₦500,000. Outside Port Harcourt? I also build <a href="/website-design-for-small-businesses-nigeria.html">websites for small businesses across Nigeria</a>.</p>
-226:     </div>
-227:   </section>
-228: 
-229:   <section class="soft">
-230:     <div class="wrap">
-231:       <div class="eyebrow">Process</div>
-232:       <h2>How it works</h2>
-233:       <div class="process" style="display:grid;gap:14px;margin-top:24px">
-234:         <div class="step"><h3>Message me</h3><p>Tell me what your business does and what you need the site to do.</p></div>
-235:         <div class="step"><h3>Scope and price</h3><p>I send a short written scope, timeline, and fixed price.</p></div>
-236:         <div class="step"><h3>Build and review</h3><p>I build, you review, and we do the agreed revisions.</p></div>
-237:         <div class="step"><h3>Launch and support</h3><p>I launch the site, train you, and stay available for 30 days.</p></div>
-238:       </div>
-239:     </div>
-240:   </section>
-241: 
-242:   <section>
-243:     <div class="wrap">
-244:       <div class="eyebrow">Work</div>
-245:       <h2>Examples of my work</h2>
-246:       <p class="sub">A live product and three concept builds. The concepts are anonymised and not affiliated with any real business.</p>
-247:       <div class="portfolio">
-248:         <a class="project" href="https://tracker.fritt.org" target="_blank" rel="noopener">
-249:           <div class="project-top">Fritt Tracker</div>
-250:           <div class="project-body"><small>Live product</small><h3>Fritt Tracker</h3><p>A live product built under Fritt.</p></div>
-251:         </a>
-252:         <a class="project" href="/concepts/property-advisory.html">
-253:           <div class="project-top">Property Advisory</div>
-254:           <div class="project-body"><small>Concept build</small><h3>Property advisory firm</h3><p>Concept for a real estate valuer and advisory firm.</p></div>
-255:         </a>
-256:         <a class="project" href="/concepts/food-supply.html">
-257:           <div class="project-top">Food Supply</div>
-258:           <div class="project-body"><small>Concept build</small><h3>Foodstuff supply business</h3><p>Concept for a local food supply company.</p></div>
-259:         </a>
-260:         <a class="project" href="/concepts/realty.html">
-261:           <div class="project-top">Realty</div>
-262:           <div class="project-body"><small>Concept build</small><h3>Real estate agency</h3><p>Concept for a property agency with WhatsApp enquiries.</p></div>
-263:         </a>
-264:       </div>
-265:     </div>
-266:   </section>
-267: 
-268:   <section id="contact" class="soft">
-269:     <div class="wrap">
-270:       <div class="contact">
-271:         <div>
-272:           <div class="eyebrow">Contact</div>
-273:           <h2>Need a website for your business?</h2>
-274:           <p>Message me on WhatsApp. Tell me your business type and what you want the site to do, and I will reply with the next steps.</p>
-275:           <div class="cta">
-276:             <a class="btn" href="https://wa.me/2349169472000?text=Hi%20Fritt%2C%20I%20need%20a%20website." target="_blank" rel="noopener">WhatsApp +234 916 947 2000</a>
-277:             <a class="btn alt" href="tel:+2349169472000">Call</a>
-278:           </div>
-279:         </div>
-280:         <div>
-281:           <p><strong>Fritt</strong><br>Founded by Jordan Sede<br>Port Harcourt, Nigeria<br>Working locally and remotely.</p>
-282:         </div>
-283:       </div>
-284:     </div>
-285:   </section>
-286: </main>
-287: 
-288: <footer>
-289:   <div class="wrap">© <span id="yr"></span> Fritt. <a href="/">Back to the homepage</a></div>
-290: </footer>
-291: <script>document.getElementById("yr").textContent = new Date().getFullYear();</script>
-292: </body>
-293: </html>
+  8: <link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg">
+  9: <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+ 10: <link rel="icon" href="/favicon.ico" sizes="any">
+ 11: <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+ 12: <link rel="manifest" href="/site.webmanifest">
+ 13: <meta name="theme-color" content="#0f2748">
+ 14: <meta name="description" content="Professional website design in Port Harcourt for small businesses. Business websites from ₦300,000, ready in 7 to 10 working days, with training and WhatsApp buttons.">
+ 15: <link rel="canonical" href="https://fritt.org/website-design-port-harcourt.html">
+ 16: <meta property="og:title" content="Website Design in Port Harcourt for Small Businesses | Fritt">
+ 17: <meta property="og:site_name" content="Fritt">
+ 18: <meta property="og:description" content="Professional website design in Port Harcourt for small businesses. Business websites from ₦300,000, ready in 7 to 10 working days, with training and WhatsApp buttons.">
+ 19: <meta name="twitter:title" content="Website Design in Port Harcourt for Small Businesses | Fritt">
+ 20: <meta name="twitter:description" content="Professional website design in Port Harcourt for small businesses. Business websites from ₦300,000, ready in 7 to 10 working days, with training and WhatsApp buttons.">
+ 21: <meta property="og:url" content="https://fritt.org/website-design-port-harcourt.html">
+ 22: <meta property="og:type" content="website">
+ 23: <meta property="og:image" content="https://fritt.org/og.png">
+ 24: <meta property="og:image:width" content="1200">
+ 25: <meta property="og:image:height" content="630">
+ 26: <meta property="og:image:alt" content="Fritt — business websites and ecommerce stores">
+ 27: <meta name="twitter:card" content="summary_large_image">
+ 28: <meta name="twitter:image" content="https://fritt.org/og.png">
+ 29: <style>
+ 30: :root{
+ 31:   --navy:#0f2748;--green:#1f7a4d;--gold:#c08a2e;--soft:#f5f8fb;
+ 32:   --muted:#5d6b7c;--line:#e3e9f0;
+ 33: }
+ 34: *{box-sizing:border-box}
+ 35: html{scroll-behavior:smooth}
+ 36: body{margin:0;background:#fff;color:var(--navy);font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.65}
+ 37: a{color:inherit}
+ 38: .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+ 39: header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+ 40: .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+ 41: .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:.02em}
+ 42: .logo-mark{width:38px;height:38px;border-radius:10px;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:Georgia,serif;font-weight:700;border-bottom:3px solid var(--gold)}
+ 43: .logo small{display:block;font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600}
+ 44: nav a.link{text-decoration:none;margin-left:22px;font-size:.92rem;font-weight:600}
+ 45: .btn{display:inline-block;padding:13px 22px;border-radius:10px;text-decoration:none;font-weight:700;font-size:.94rem;border:2px solid var(--green);background:var(--green);color:#fff;transition:.2s}
+ 46: .btn:hover{transform:translateY(-2px)}
+ 47: .btn.alt{background:#fff;color:var(--navy);border-color:var(--navy)}
+ 48: .btn.alt:hover{background:var(--navy);color:#fff}
+ 49: .btn.small{padding:9px 16px;font-size:.86rem}
+ 50: .hero{padding:80px 0 70px;background:radial-gradient(circle at 88% 12%,#eaf3ff 0 220px,transparent 221px),radial-gradient(circle at 8% 85%,#eaf7ef 0 170px,transparent 171px)}
+ 51: .hero-grid{display:grid;gap:38px;align-items:center}
+ 52: @media(min-width:880px){.hero-grid{grid-template-columns:1.2fr .8fr}}
+ 53: .kicker{color:var(--gold);font-weight:800;letter-spacing:.22em;text-transform:uppercase;font-size:.76rem}
+ 54: h1{font-size:clamp(2.3rem,5.8vw,4rem);line-height:1.06;letter-spacing:-.03em;margin:14px 0 18px}
+ 55: h1 em{font-style:normal;color:var(--green)}
+ 56: .lead{font-size:1.12rem;color:var(--muted);max-width:54ch;margin:0 0 26px}
+ 57: .cta{display:flex;gap:12px;flex-wrap:wrap}
+ 58: .hero-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:0 16px 44px rgba(15,39,72,.08)}
+ 59: .hero-card h3{margin:0 0 12px;font-size:1.05rem}
+ 60: .hero-card ul{margin:0;padding-left:20px;color:var(--muted);font-size:.94rem}
+ 61: .hero-card li{margin:6px 0}
+ 62: section{padding:74px 0}
+ 63: .soft{background:var(--soft)}
+ 64: .eyebrow{color:var(--gold);font-weight:800;letter-spacing:.22em;text-transform:uppercase;font-size:.76rem}
+ 65: h2{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin:10px 0 12px;letter-spacing:-.02em}
+ 66: .sub{color:var(--muted);max-width:60ch;margin:0 0 34px}
+ 67: .grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+ 68: .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;transition:.2s}
+ 69: .card:hover{border-color:var(--green);box-shadow:0 12px 30px rgba(15,39,72,.08);transform:translateY(-3px)}
+ 70: .card .icon{font-size:1.7rem}
+ 71: .card h3{margin:12px 0 6px;font-size:1.1rem}
+ 72: .card p{margin:0;color:var(--muted);font-size:.95rem}
+ 73: .packages{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+ 74: .package{background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px;position:relative}
+ 75: .package.featured{border-color:var(--green);box-shadow:0 16px 40px rgba(31,122,77,.12)}
+ 76: .badge{position:absolute;top:-13px;left:24px;background:var(--green);color:#fff;padding:5px 12px;border-radius:999px;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+ 77: .price{font-size:1.9rem;font-weight:800;line-height:1.1;margin:12px 0 2px}
+ 78: .price span{font-size:.92rem;color:var(--muted);font-weight:600}
+ 79: .package ul{padding-left:20px;color:var(--muted);margin:16px 0 22px}
+ 80: .package li{margin:7px 0}
+ 81: .portfolio{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+ 82: .project{display:block;text-decoration:none;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff;transition:.2s}
+ 83: .project:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(15,39,72,.08)}
+ 84: .project-top{height:140px;background:linear-gradient(135deg,var(--navy),#1f5fa8);display:grid;place-items:center;color:#fff;font-family:Georgia,serif;font-size:1.35rem}
+ 85: .project:nth-child(2) .project-top{background:linear-gradient(135deg,#1f7a4d,#3aa76d)}
+ 86: .project:nth-child(3) .project-top{background:linear-gradient(135deg,#8a5a1f,#c08a2e)}
+ 87: .project:nth-child(4) .project-top{background:linear-gradient(135deg,#1f3a5f,#0f2748)}
+ 88: .project-body{padding:18px}
+ 89: .project-body small{display:inline-block;background:#eaf7ef;color:var(--green);padding:4px 10px;border-radius:999px;font-weight:800;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase}
+ 90: .project-body h3{margin:10px 0 6px;font-size:1rem}
+ 91: .project-body p{margin:0;color:var(--muted);font-size:.9rem}
+ 92: .process{counter-reset:step}
+ 93: .step{position:relative;padding:24px 24px 24px 78px;background:#fff;border:1px solid var(--line);border-radius:18px}
+ 94: .step::before{counter-increment:step;content:counter(step);position:absolute;left:22px;top:22px;width:42px;height:42px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:800}
+ 95: .step h3{margin:0 0 6px;font-size:1.02rem}
+ 96: .step p{margin:0;color:var(--muted);font-size:.94rem}
+ 97: .faq{display:grid;gap:12px}
+ 98: details{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:#fff}
+ 99: summary{font-weight:800;cursor:pointer;font-size:.98rem}
+100: details p{color:var(--muted);margin:10px 0 0;font-size:.94rem}
+101: .contact{background:var(--navy);color:#fff;border-radius:26px;padding:44px 30px;display:grid;gap:24px}
+102: @media(min-width:820px){.contact{grid-template-columns:1.2fr .8fr;padding:52px}}
+103: .contact p{color:rgba(255,255,255,.78);max-width:52ch;font-size:.98rem}
+104: .contact a.btn{background:var(--gold);border-color:var(--gold);color:#1b1305}
+105: .contact a.btn.alt{background:transparent;color:#fff;border-color:#fff}
+106: footer{border-top:1px solid var(--line);padding:28px 22px;color:var(--muted);font-size:.88rem;text-align:center}
+107: footer .frittLinks{margin-top:8px}
+108: footer .frittLinks a{text-decoration:none;font-weight:600}
+109: @media(max-width:680px){
+110:   nav a.link{display:none}
+111:   .hero{padding:52px 0 56px}
+112:   section{padding:54px 0}
+113: }
+114: .package .addon{
+115:   font-size:.9rem;
+116:   color:var(--muted);
+117:   background:#fff8e6;
+118:   border:1px solid #f0dfb2;
+119:   padding:12px 14px;
+120:   border-radius:12px;
+121:   margin:0 0 20px;
+122: }
+123: .package .addon strong{color:var(--navy)}
+124: </style>
+125: <script type="application/ld+json">
+126: {
+127:   "@context": "https://schema.org",
+128:   "@type": "Service",
+129:   "name": "Website design in Port Harcourt",
+130:   "url": "https://fritt.org/website-design-port-harcourt.html",
+131:   "serviceType": "Website design",
+132:   "description": "Business website design for small businesses in Port Harcourt: up to 5 pages, mobile responsive, contact form with WhatsApp buttons, Google Maps, basic SEO, and training.",
+133:   "provider": {
+134:     "@type": "ProfessionalService",
+135:     "name": "Fritt",
+136:     "url": "https://fritt.org/",
+137:     "telephone": "+2349169472000"
+138:   },
+139:   "areaServed": {
+140:     "@type": "City",
+141:     "name": "Port Harcourt"
+142:   },
+143:   "offers": {
+144:     "@type": "Offer",
+145:     "name": "Business Website",
+146:     "priceCurrency": "NGN",
+147:     "priceSpecification": {
+148:       "@type": "PriceSpecification",
+149:       "minPrice": 300000,
+150:       "priceCurrency": "NGN"
+151:     }
+152:   }
+153: }
+154: </script>
+155: </head>
+156: <body>
+157: <header>
+158:   <div class="wrap nav">
+159:     <a class="logo" href="/">
+160:       <span class="logo-mark">F</span>
+161:       <span><b>Fritt</b><small>Websites by Jordan Sede</small></span>
+162:     </a>
+163:     <nav>
+164:       <a class="link" href="/#services">Services</a>
+165:       <a class="link" href="/#packages">Packages</a>
+166:       <a class="link" href="/#work">Work</a>
+167:       <a class="link" href="/#contact">Contact</a>
+168:       <a class="btn small" href="https://wa.me/2349169472000?text=Hi%20Fritt%2C%20I%20need%20a%20website." target="_blank" rel="noopener">WhatsApp</a>
+169:     </nav>
+170:   </div>
+171: </header>
+172: 
+173: <main id="top">
+174:   <section class="hero">
+175:     <div class="wrap hero-grid">
+176:       <div>
+177:         <div class="kicker">Website design · Port Harcourt</div>
+178:         <h1>Website design in Port Harcourt for <em>small businesses.</em></h1>
+179:         <p class="lead">I’m Jordan, founder of Fritt. I design and build business websites for small businesses in Port Harcourt, with a fixed price, a clear timeline, and a site you can edit yourself.</p>
+180:         <div class="cta">
+181:           <a class="btn" href="https://wa.me/2349169472000?text=Hi%20Fritt%2C%20I%20need%20a%20website." target="_blank" rel="noopener">WhatsApp me</a>
+182:           <a class="btn alt" href="#price">See the price</a>
+183:         </div>
+184:       </div>
+185:       <div class="hero-card">
+186:         <h3>Business Website at a glance</h3>
+187:         <ul>
+188:           <li>From ₦300,000, fixed price</li>
+189:           <li>Up to 5 pages</li>
+190:           <li>Ready in 7 to 10 working days</li>
+191:           <li>Training included</li>
+192:           <li>Domain and standard hosting for the first year</li>
+193:         </ul>
+194:       </div>
+195:     </div>
+196:   </section>
+197: 
+198:   <section>
+199:     <div class="wrap">
+200:       <div class="eyebrow">Why it matters</div>
+201:       <h2>Why your Port Harcourt business needs a website</h2>
+202:       <p class="sub">Customers search on their phones before they call or visit. A clear website with your services, your location, and a WhatsApp button helps them trust you and reach you in one tap. Without one, you depend on word of mouth and social media pages you do not fully control. Not sure yet? Read <a href="/do-small-businesses-in-port-harcourt-need-a-website.html">do small businesses in Port Harcourt need a website</a>.</p>
+203:     </div>
+204:   </section>
+205: 
+206:   <section class="soft">
+207:     <div class="wrap">
+208:       <div class="eyebrow">What you get</div>
+209:       <h2>What the Business Website package includes</h2>
+210:       <div class="grid">
+211:         <div class="card"><h3>Up to 5 pages</h3><p>Enough for your home page, about, services, gallery, and contact details.</p></div>
+212:         <div class="card"><h3>Mobile responsive design</h3><p>Your site looks right on phones, tablets, and computers.</p></div>
+213:         <div class="card"><h3>Contact form and WhatsApp</h3><p>Visitors can message you, call you, or send an enquiry in one tap.</p></div>
+214:         <div class="card"><h3>Google Maps and basic SEO</h3><p>Customers can find your location, and Google can understand what you offer.</p></div>
+215:         <div class="card"><h3>One round of revisions</h3><p>You review the build and we make the agreed changes.</p></div>
+216:         <div class="card"><h3>Training</h3><p>I show you how to edit your content yourself.</p></div>
+217:         <div class="card"><h3>Domain and hosting</h3><p>Your domain and standard hosting are included for the first year. After that, you pay the renewals.</p></div>
+218:       </div>
+219:     </div>
+220:   </section>
+221: 
+222:   <section id="price">
+223:     <div class="wrap">
+224:       <div class="eyebrow">Price and timeline</div>
+225:       <h2>Website design prices in Port Harcourt</h2>
+226:       <p class="sub">Most developers hide their prices. I do not. See <a href="/how-much-does-a-website-cost-in-nigeria.html">how much a website costs in Nigeria</a> for the full picture.</p>
+227:       <div class="packages">
+228:         <div class="package featured">
+229:           <h3>Business Website</h3>
+230:           <div class="price">₦300,000</div>
+231:           <p>Fixed starting price. Ready in 7 to 10 working days.</p>
+232:           <p class="addon">Final quote depends on pages and features. I send a short written scope, timeline, and fixed price before any work begins. Optional monthly maintenance from <strong>₦25,000</strong> covers updates, backups, security, and small edits. Domain and hosting renewals after the first year are paid separately.</p>
+233:           <a class="btn" href="https://wa.me/2349169472000?text=Hi%20Fritt%2C%20I%20want%20the%20Business%20Website%20package." target="_blank" rel="noopener">Start Business Website</a>
+234:         </div>
+235:       </div>
+236:       <p class="sub" style="margin-top:22px">Selling products online? See <a href="/ecommerce-website-developer-port-harcourt.html">ecommerce website development in Port Harcourt</a>, from ₦500,000. Outside Port Harcourt? I also build <a href="/website-design-for-small-businesses-nigeria.html">websites for small businesses across Nigeria</a>.</p>
+237:     </div>
+238:   </section>
+239: 
+240:   <section class="soft">
+241:     <div class="wrap">
+242:       <div class="eyebrow">Process</div>
+243:       <h2>How it works</h2>
+244:       <div class="process" style="display:grid;gap:14px;margin-top:24px">
+245:         <div class="step"><h3>Message me</h3><p>Tell me what your business does and what you need the site to do.</p></div>
+246:         <div class="step"><h3>Scope and price</h3><p>I send a short written scope, timeline, and fixed price.</p></div>
+247:         <div class="step"><h3>Build and review</h3><p>I build, you review, and we do the agreed revisions.</p></div>
+248:         <div class="step"><h3>Launch and support</h3><p>I launch the site, train you, and stay available for 30 days.</p></div>
+249:       </div>
+250:     </div>
+251:   </section>
+252: 
+253:   <section>
+254:     <div class="wrap">
+255:       <div class="eyebrow">Work</div>
+256:       <h2>Examples of my work</h2>
+257:       <p class="sub">A live product and three concept builds. The concepts are anonymised and not affiliated with any real business.</p>
+258:       <div class="portfolio">
+259:         <a class="project" href="https://tracker.fritt.org" target="_blank" rel="noopener">
+260:           <div class="project-top">Fritt Tracker</div>
+261:           <div class="project-body"><small>Live product</small><h3>Fritt Tracker</h3><p>A live product built under Fritt.</p></div>
+262:         </a>
+263:         <a class="project" href="/concepts/property-advisory.html">
+264:           <div class="project-top">Property Advisory</div>
+265:           <div class="project-body"><small>Concept build</small><h3>Property advisory firm</h3><p>Concept for a real estate valuer and advisory firm.</p></div>
+266:         </a>
+267:         <a class="project" href="/concepts/food-supply.html">
+268:           <div class="project-top">Food Supply</div>
+269:           <div class="project-body"><small>Concept build</small><h3>Foodstuff supply business</h3><p>Concept for a local food supply company.</p></div>
+270:         </a>
+271:         <a class="project" href="/concepts/realty.html">
+272:           <div class="project-top">Realty</div>
+273:           <div class="project-body"><small>Concept build</small><h3>Real estate agency</h3><p>Concept for a property agency with WhatsApp enquiries.</p></div>
+274:         </a>
+275:       </div>
+276:     </div>
+277:   </section>
+278: 
+279:   <section id="contact" class="soft">
+280:     <div class="wrap">
+281:       <div class="contact">
+282:         <div>
+283:           <div class="eyebrow">Contact</div>
+284:           <h2>Need a website for your business?</h2>
+285:           <p>Message me on WhatsApp. Tell me your business type and what you want the site to do, and I will reply with the next steps.</p>
+286:           <div class="cta">
+287:             <a class="btn" href="https://wa.me/2349169472000?text=Hi%20Fritt%2C%20I%20need%20a%20website." target="_blank" rel="noopener">WhatsApp +234 916 947 2000</a>
+288:             <a class="btn alt" href="tel:+2349169472000">Call</a>
+289:           </div>
+290:         </div>
+291:         <div>
+292:           <p><strong>Fritt</strong><br>Founded by Jordan Sede<br>Port Harcourt, Nigeria<br>Working locally and remotely.</p>
+293:         </div>
+294:       </div>
+295:     </div>
+296:   </section>
+297: </main>
+298: 
+299: <footer>
+300:   <div class="wrap">
+301:     © <span id="yr"></span> Fritt. <a href="/">Back to the homepage</a>
+302:     <div class="frittLinks">
+303:       <a href="https://fritt.org">Fritt</a> ·
+304:       <a href="https://tracker.fritt.org">Fritt Tracker</a> ·
+305:       <a href="https://roastroom.fritt.org">The Roast Room</a>
+306:     </div>
+307:   </div>
+308: </footer>
+309: <script>document.getElementById("yr").textContent = new Date().getFullYear();</script>
+310: </body>
+311: </html>
 
 ================
 File: robots.txt
@@ -2871,503 +3037,495 @@ File: index.html
   4: <meta charset="UTF-8">
   5: <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   6: <meta name="color-scheme" content="light">
-  7: <title>Website Developer in Port Harcourt | Fritt Business Websites and Ecommerce</title>
-  8: <link rel="icon" type="image/svg+xml" sizes="any" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 38 38'%3E%3Cdefs%3E%3CclipPath id='c'%3E%3Crect width='38' height='38' rx='10'/%3E%3C/clipPath%3E%3C/defs%3E%3Cg clip-path='url(%23c)'%3E%3Crect width='38' height='38' fill='%230f2748'/%3E%3Crect x='0' y='35' width='38' height='3' fill='%23c08a2e'/%3E%3C/g%3E%3Ctext x='19' y='24.5' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='20' fill='%23ffffff'%3EF%3C/text%3E%3C/svg%3E">
-  9: <meta name="description" content="Fritt builds business websites and ecommerce stores in Port Harcourt. Fixed prices from ₦300,000, mobile ready, with WhatsApp enquiry buttons.">
- 10: <link rel="canonical" href="https://fritt.org/">
- 11: <meta property="og:title" content="Website Developer in Port Harcourt | Fritt Business Websites and Ecommerce">
- 12: <meta property="og:description" content="Fritt builds business websites and ecommerce stores in Port Harcourt. Fixed prices from ₦300,000, mobile ready, with WhatsApp enquiry buttons.">
- 13: <meta property="og:url" content="https://fritt.org/">
- 14: <meta property="og:type" content="website">
- 15: <meta property="og:image" content="https://fritt.org/og.png">
- 16: <meta property="og:image:width" content="1200">
- 17: <meta property="og:image:height" content="630">
- 18: <meta property="og:image:alt" content="Fritt — business websites and ecommerce stores">
- 19: <meta name="twitter:card" content="summary_large_image">
- 20: <meta name="twitter:image" content="https://fritt.org/og.png">
- 21: <style>
- 22: :root{
- 23:   --navy:#0f2748;--green:#1f7a4d;--gold:#c08a2e;--soft:#f5f8fb;
- 24:   --muted:#5d6b7c;--line:#e3e9f0;
- 25: }
- 26: *{box-sizing:border-box}
- 27: html{scroll-behavior:smooth}
- 28: body{margin:0;background:#fff;color:var(--navy);font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.65}
- 29: a{color:inherit}
- 30: .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
- 31: header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
- 32: .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
- 33: .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:.02em}
- 34: .logo-mark{width:38px;height:38px;border-radius:10px;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:Georgia,serif;font-weight:700;border-bottom:3px solid var(--gold)}
- 35: .logo small{display:block;font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600}
- 36: nav a.link{text-decoration:none;margin-left:22px;font-size:.92rem;font-weight:600}
- 37: .btn{display:inline-block;padding:13px 22px;border-radius:10px;text-decoration:none;font-weight:700;font-size:.94rem;border:2px solid var(--green);background:var(--green);color:#fff;transition:.2s}
- 38: .btn:hover{transform:translateY(-2px)}
- 39: .btn.alt{background:#fff;color:var(--navy);border-color:var(--navy)}
- 40: .btn.alt:hover{background:var(--navy);color:#fff}
- 41: .btn.small{padding:9px 16px;font-size:.86rem}
- 42: .hero{padding:80px 0 70px;background:radial-gradient(circle at 88% 12%,#eaf3ff 0 220px,transparent 221px),radial-gradient(circle at 8% 85%,#eaf7ef 0 170px,transparent 171px)}
- 43: .hero-grid{display:grid;gap:38px;align-items:center}
- 44: @media(min-width:880px){.hero-grid{grid-template-columns:1.2fr .8fr}}
- 45: .kicker{color:var(--gold);font-weight:800;letter-spacing:.22em;text-transform:uppercase;font-size:.76rem}
- 46: h1{font-size:clamp(2.3rem,5.8vw,4rem);line-height:1.06;letter-spacing:-.03em;margin:14px 0 18px}
- 47: h1 em{font-style:normal;color:var(--green)}
- 48: .lead{font-size:1.12rem;color:var(--muted);max-width:54ch;margin:0 0 26px}
- 49: .cta{display:flex;gap:12px;flex-wrap:wrap}
- 50: .hero-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:0 16px 44px rgba(15,39,72,.08)}
- 51: .hero-card h3{margin:0 0 12px;font-size:1.05rem}
- 52: .hero-card ul{margin:0;padding-left:20px;color:var(--muted);font-size:.94rem}
- 53: .hero-card li{margin:6px 0}
- 54: section{padding:74px 0}
- 55: .soft{background:var(--soft)}
- 56: .eyebrow{color:var(--gold);font-weight:800;letter-spacing:.22em;text-transform:uppercase;font-size:.76rem}
- 57: h2{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin:10px 0 12px;letter-spacing:-.02em}
- 58: .sub{color:var(--muted);max-width:60ch;margin:0 0 34px}
- 59: .grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
- 60: .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;transition:.2s}
- 61: .card:hover{border-color:var(--green);box-shadow:0 12px 30px rgba(15,39,72,.08);transform:translateY(-3px)}
- 62: .card .icon{font-size:1.7rem}
- 63: .card h3{margin:12px 0 6px;font-size:1.1rem}
- 64: .card p{margin:0;color:var(--muted);font-size:.95rem}
- 65: .packages{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
- 66: .package{background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px;position:relative}
- 67: .package.featured{border-color:var(--green);box-shadow:0 16px 40px rgba(31,122,77,.12)}
- 68: .badge{position:absolute;top:-13px;left:24px;background:var(--green);color:#fff;padding:5px 12px;border-radius:999px;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
- 69: .price{font-size:1.9rem;font-weight:800;line-height:1.1;margin:12px 0 2px}
- 70: .price span{font-size:.92rem;color:var(--muted);font-weight:600}
- 71: .package ul{padding-left:20px;color:var(--muted);margin:16px 0 22px}
- 72: .package li{margin:7px 0}
- 73: .portfolio{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
- 74: .project{display:block;text-decoration:none;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff;transition:.2s}
- 75: .project:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(15,39,72,.08)}
- 76: .project-top{height:140px;background:linear-gradient(135deg,var(--navy),#1f5fa8);display:grid;place-items:center;color:#fff;font-family:Georgia,serif;font-size:1.35rem}
- 77: .project:nth-child(2) .project-top{background:linear-gradient(135deg,#1f7a4d,#3aa76d)}
- 78: .project:nth-child(3) .project-top{background:linear-gradient(135deg,#8a5a1f,#c08a2e)}
- 79: .project:nth-child(4) .project-top{background:linear-gradient(135deg,#1f3a5f,#0f2748)}
- 80: .project-body{padding:18px}
- 81: .project-body small{display:inline-block;background:#eaf7ef;color:var(--green);padding:4px 10px;border-radius:999px;font-weight:800;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase}
- 82: .project-body h3{margin:10px 0 6px;font-size:1rem}
- 83: .project-body p{margin:0;color:var(--muted);font-size:.9rem}
- 84: .process{counter-reset:step}
- 85: .step{position:relative;padding:24px 24px 24px 78px;background:#fff;border:1px solid var(--line);border-radius:18px}
- 86: .step::before{counter-increment:step;content:counter(step);position:absolute;left:22px;top:22px;width:42px;height:42px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:800}
- 87: .step h3{margin:0 0 6px;font-size:1.02rem}
- 88: .step p{margin:0;color:var(--muted);font-size:.94rem}
- 89: .faq{display:grid;gap:12px}
- 90: details{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:#fff}
- 91: summary{font-weight:800;cursor:pointer;font-size:.98rem}
- 92: details p{color:var(--muted);margin:10px 0 0;font-size:.94rem}
- 93: .contact{background:var(--navy);color:#fff;border-radius:26px;padding:44px 30px;display:grid;gap:24px}
- 94: @media(min-width:820px){.contact{grid-template-columns:1.2fr .8fr;padding:52px}}
- 95: .contact p{color:rgba(255,255,255,.78);max-width:52ch;font-size:.98rem}
- 96: .contact a.btn{background:var(--gold);border-color:var(--gold);color:#1b1305}
- 97: .contact a.btn.alt{background:transparent;color:#fff;border-color:#fff}
- 98: footer{border-top:1px solid var(--line);padding:28px 22px;color:var(--muted);font-size:.88rem;text-align:center}
- 99: @media(max-width:680px){
-100:   nav a.link{display:none}
-101:   .hero{padding:52px 0 56px}
-102:   section{padding:54px 0}
-103: }
-104: .package .addon{
-105:   font-size:.9rem;
-106:   color:var(--muted);
-107:   background:#fff8e6;
-108:   border:1px solid #f0dfb2;
-109:   padding:12px 14px;
-110:   border-radius:12px;
-111:   margin:0 0 20px;
-112: }
-113: .package .addon strong{color:var(--navy)}
-114: </style>
-115: <script type="application/ld+json">
-116: {
-117:   "@context": "https://schema.org",
-118:   "@type": "ProfessionalService",
-119:   "name": "Fritt",
-120:   "url": "https://fritt.org/",
-121:   "image": "https://fritt.org/og.png",
-122:   "description": "Fritt builds business websites and ecommerce stores for small businesses in Port Harcourt, Nigeria, with fixed prices and WhatsApp enquiry buttons.",
-123:   "telephone": "+2349169472000",
-124:   "founder": {
-125:     "@type": "Person",
-126:     "name": "Jordan Sede"
-127:   },
-128:   "address": {
-129:     "@type": "PostalAddress",
-130:     "addressLocality": "Port Harcourt",
-131:     "addressRegion": "Rivers State",
-132:     "addressCountry": "NG"
-133:   },
-134:   "areaServed": [
-135:     {
-136:       "@type": "City",
-137:       "name": "Port Harcourt"
-138:     },
-139:     {
-140:       "@type": "Country",
-141:       "name": "Nigeria"
-142:     },
-143:     "Worldwide"
-144:   ],
-145:   "priceRange": "₦300,000 to ₦500,000",
-146:   "serviceType": [
-147:     "Website design",
-148:     "Ecommerce website development"
-149:   ],
-150:   "hasOfferCatalog": {
-151:     "@type": "OfferCatalog",
-152:     "name": "Fritt packages",
-153:     "itemListElement": [
-154:       {
-155:         "@type": "Offer",
-156:         "name": "Business Website",
-157:         "priceCurrency": "NGN",
-158:         "priceSpecification": {
-159:           "@type": "PriceSpecification",
-160:           "minPrice": 300000,
-161:           "priceCurrency": "NGN"
-162:         },
-163:         "itemOffered": {
-164:           "@type": "Service",
-165:           "name": "Business Website"
-166:         }
-167:       },
-168:       {
-169:         "@type": "Offer",
-170:         "name": "Ecommerce Starter",
-171:         "priceCurrency": "NGN",
-172:         "priceSpecification": {
-173:           "@type": "PriceSpecification",
-174:           "minPrice": 500000,
-175:           "priceCurrency": "NGN"
-176:         },
-177:         "itemOffered": {
-178:           "@type": "Service",
-179:           "name": "Ecommerce Starter"
-180:         }
-181:       }
-182:     ]
-183:   }
-184: }
-185: </script>
-186: <script type="application/ld+json">
-187: {
-188:   "@context": "https://schema.org",
-189:   "@type": "FAQPage",
-190:   "mainEntity": [
-191:     {
-192:       "@type": "Question",
-193:       "name": "How much does a website cost in Port Harcourt?",
-194:       "acceptedAnswer": {
-195:         "@type": "Answer",
-196:         "text": "A Business Website starts at ₦300,000 for up to 5 pages, and an Ecommerce Starter store starts at ₦500,000 for up to 20 products. These are fixed starting prices. The final quote depends on your pages, products, and features, and I send a short written scope, timeline, and fixed price before any work begins. Both include your domain and standard hosting for the first year."
-197:       }
-198:     },
-199:     {
-200:       "@type": "Question",
-201:       "name": "Are the domain and hosting included in the price?",
-202:       "acceptedAnswer": {
-203:         "@type": "Answer",
-204:         "text": "Yes. Both packages include your domain and standard hosting for the first year. After that, you pay the renewals. Optional monthly maintenance does not include hosting."
-205:       }
-206:     },
-207:     {
-208:       "@type": "Question",
-209:       "name": "How long does it take to build a website?",
-210:       "acceptedAnswer": {
-211:         "@type": "Answer",
-212:         "text": "A Business Website takes 7 to 10 working days. An Ecommerce Starter store takes 14 to 21 working days. The exact timeline is confirmed in the written scope before we start."
-213:       }
-214:     },
-215:     {
-216:       "@type": "Question",
-217:       "name": "What is included in the Business Website package?",
-218:       "acceptedAnswer": {
-219:         "@type": "Answer",
-220:         "text": "Up to 5 pages, a mobile responsive design, a contact form with WhatsApp and call buttons, Google Maps, basic SEO setup, one round of revisions, training so you can edit your content yourself, and your domain and standard hosting for the first year."
-221:       }
-222:     },
-223:     {
-224:       "@type": "Question",
-225:       "name": "Can you build an ecommerce store for my business?",
-226:       "acceptedAnswer": {
-227:         "@type": "Answer",
-228:         "text": "Yes. The Ecommerce Starter package includes up to 20 products, a cart, checkout and payments, delivery options, two rounds of revisions, training so you can manage products and orders yourself, and your domain and standard hosting for the first year."
-229:       }
-230:     },
-231:     {
-232:       "@type": "Question",
-233:       "name": "How do payments work on an online store?",
-234:       "acceptedAnswer": {
-235:         "@type": "Answer",
-236:         "text": "Customers pay at checkout through a payment provider connected to your own account, so the money goes straight to you. For Nigerian businesses my default is Flutterwave, and I can set up Paystack or another provider if you prefer. Businesses registered in a country Stripe supports can use Stripe."
-237:       }
-238:     },
-239:     {
-240:       "@type": "Question",
-241:       "name": "Will I be able to update the website myself?",
-242:       "acceptedAnswer": {
-243:         "@type": "Answer",
-244:         "text": "Yes. Every package includes training so you can edit content on your own, and I stay available for 30 days after launch. If you would rather not handle it, optional monthly maintenance from ₦25,000 covers updates, backups, security, and small edits. It does not cover hosting renewals, which are paid separately after the first year."
-245:       }
-246:     },
-247:     {
-248:       "@type": "Question",
-249:       "name": "Do you work with clients outside Port Harcourt?",
-250:       "acceptedAnswer": {
-251:         "@type": "Answer",
-252:         "text": "Yes. I’m based in Nigeria and work with clients locally and remotely, in Nigeria and abroad. WhatsApp works from anywhere, so we can start the conversation whenever suits you."
-253:       }
-254:     },
-255:     {
-256:       "@type": "Question",
-257:       "name": "How do we start?",
-258:       "acceptedAnswer": {
-259:         "@type": "Answer",
-260:         "text": "WhatsApp me the word SITE and tell me what your business does. I’ll reply with the next steps."
-261:       }
-262:     }
-263:   ]
-264: }
-265: </script>
-266: </head>
-267: <body>
-268: <header>
-269:   <div class="wrap nav">
-270:     <a class="logo" href="#top">
-271:       <span class="logo-mark">F</span>
-272:       <span><b>Fritt</b><small>Websites by Jordan Sede</small></span>
-273:     </a>
-274:     <nav>
-275:       <a class="link" href="#services">Services</a>
-276:       <a class="link" href="#packages">Packages</a>
-277:       <a class="link" href="#work">Work</a>
-278:       <a class="link" href="#contact">Contact</a>
-279:       <a class="btn small" href="https://wa.me/2349169472000?text=Hi%20Fritt%2C%20I%20need%20a%20website." target="_blank" rel="noopener">WhatsApp</a>
-280:     </nav>
-281:   </div>
-282: </header>
-283: 
-284: <main id="top">
-285:   <section class="hero">
-286:     <div class="wrap hero-grid">
-287:       <div>
-288:         <div class="kicker">Business Websites · Ecommerce Stores</div>
-289:         <h1>Website developer in Port Harcourt for businesses that want to look <em>serious.</em></h1>
-290:         <p class="lead">I’m Jordan, founder of Fritt. I build business websites and ecommerce stores that help companies look credible, get found online, and receive more enquiries.</p>
-291:         <div class="cta">
-292:           <a class="btn" href="https://wa.me/2349169472000?text=Hi%20Fritt%2C%20I%20need%20a%20website." target="_blank" rel="noopener">WhatsApp me SITE</a>
-293:           <a class="btn alt" href="#packages">See packages</a>
-294:         </div>
-295:       </div>
-296:       <aside class="hero-card">
-297:         <h3>What you get</h3>
-298:         <ul>
-299:           <li>Mobile-friendly design</li>
-300:           <li>WhatsApp and call buttons</li>
-301:           <li>Basic SEO setup</li>
-302:           <li>Google Maps and contact form</li>
-303:           <li>Training so you can edit content</li>
-304:           <li>Domain and standard hosting for the first year</li>
-305:           <li>Optional monthly maintenance</li>
-306:         </ul>
-307:       </aside>
-308:     </div>
-309:   </section>
-310: 
-311:   <section id="services">
-312:     <div class="wrap">
-313:       <div class="eyebrow">Services</div>
-314:       <h2>Website design and ecommerce services in Port Harcourt</h2>
-315:       <p class="sub">Two services, both built to look credible, work well on mobile, and make it easy for customers to message you on WhatsApp. Read more about <a href="/website-design-port-harcourt.html">website design</a> and <a href="/ecommerce-website-developer-port-harcourt.html">ecommerce website development</a> in Port Harcourt, or <a href="/website-design-for-small-businesses-nigeria.html">website design for small businesses across Nigeria</a>.</p>
-316:       <div class="grid">
-317:         <div class="card">
-318:           <div class="icon">🌐</div>
-319:           <h3>Business Website</h3>
-320:           <p>A professional site for a company that needs to look credible, show services, and receive enquiries.</p>
-321:         </div>
-322:         <div class="card">
-323:           <div class="icon">🛒</div>
-324:           <h3>Ecommerce Starter</h3>
-325:           <p>An online store with products, payments, delivery options, and a simple way to manage orders.</p>
-326:         </div>
-327:       </div>
-328:     </div>
-329:   </section>
-330: 
-331:   <section id="packages" class="soft">
-332:     <div class="wrap">
-333:       <div class="eyebrow">Packages</div>
-334:       <h2>Pricing</h2>
-335:       <p class="sub">Fixed starting prices. Final quote depends on pages, products, and features.</p>
-336:       <div class="packages">
-337:         <article class="package">
-338:           <h3>Business Website</h3>
-339:           <div class="price">₦300,000</div>
-340:           <ul>
-341:             <li>Up to 5 pages</li>
-342:             <li>Mobile responsive</li>
-343:             <li>Contact form + WhatsApp</li>
-344:             <li>Google Maps + basic SEO</li>
-345:             <li>1 round of revisions</li>
-346:             <li>7–10 working days</li>
-347:             <li>Training so you can edit content yourself</li>
-348:             <li>Domain and standard hosting included for the first year</li>
-349:           </ul>
-350:           <p class="addon">Optional: monthly maintenance from <strong>₦25,000/month</strong> includes updates, backups, security, and small edits. Domain and hosting renewals after the first year are paid separately.</p>
-351:           <a class="btn" href="https://wa.me/2349169472000?text=Hi%20Fritt%2C%20I%20want%20the%20Business%20Website%20package." target="_blank" rel="noopener">Start Business Website</a>
-352:         </article>
-353: 
-354:         <article class="package featured">
-355:           <span class="badge">Popular</span>
-356:           <h3>Ecommerce Starter</h3>
-357:           <div class="price">₦500,000</div>
-358:           <ul>
-359:             <li>Up to 20 products</li>
-360:             <li>Cart, checkout, payments</li>
-361:             <li>Delivery options</li>
-362:             <li>Product management training</li>
-363:             <li>2 rounds of revisions</li>
-364:             <li>14–21 working days</li>
-365:             <li>Training so you can manage orders yourself</li>
-366:             <li>Domain and standard hosting included for the first year</li>
-367:           </ul>
-368:           <p class="addon">Optional: monthly maintenance from <strong>₦25,000/month</strong> includes updates, backups, security, and small edits. Domain and hosting renewals after the first year are paid separately.</p>
-369:           <a class="btn" href="https://wa.me/2349169472000?text=Hi%20Fritt%2C%20I%20want%20the%20Ecommerce%20Starter%20package." target="_blank" rel="noopener">Start Ecommerce Store</a>
-370:         </article>
-371:       </div>
-372:     </div>
-373:   </section>
-374: 
-375:   <section id="work">
-376:     <div class="wrap">
-377:       <div class="eyebrow">Work</div>
-378:       <h2>Portfolio</h2>
-379:       <div class="portfolio">
-380:         <a class="project" href="https://tracker.fritt.org" target="_blank" rel="noopener">
-381:           <div class="project-top">Fritt Tracker</div>
-382:           <div class="project-body">
-383:             <small>Live product</small>
-384:             <h3>Fritt Tracker</h3>
-385:             <p>A live product built under Fritt. Product thinking, UI, and full-stack delivery.</p>
-386:           </div>
-387:         </a>
-388: 
-389:         <a class="project" href="/concepts/property-advisory.html">
-390:           <div class="project-top">Property Advisory</div>
-391:           <div class="project-body">
-392:             <small>Concept build</small>
-393:             <h3>Property advisory firm</h3>
-394:             <p>Concept for a real estate valuer and advisory firm.</p>
-395:           </div>
-396:         </a>
-397: 
-398:         <a class="project" href="/concepts/food-supply.html">
-399:           <div class="project-top">Food Supply</div>
-400:           <div class="project-body">
-401:             <small>Concept build</small>
-402:             <h3>Foodstuff supply business</h3>
-403:             <p>Concept for a local food supply company. Clean, warm, enquiry-focused.</p>
-404:           </div>
-405:         </a>
-406: 
-407:         <a class="project" href="/concepts/realty.html">
-408:           <div class="project-top">Realty</div>
-409:           <div class="project-body">
-410:             <small>Concept build</small>
-411:             <h3>Real estate agency</h3>
-412:             <p>Concept for a property agency with listings, gallery, and WhatsApp enquiries.</p>
-413:           </div>
-414:         </a>
-415:       </div>
-416:     </div>
-417:   </section>
-418: 
-419:   <section class="soft">
-420:     <div class="wrap">
-421:       <div class="eyebrow">Process</div>
-422:       <h2>How it works</h2>
-423:       <div class="grid process">
-424:         <div class="step"><h3>Message me</h3><p>Tell me what your business does and what you need the site to do.</p></div>
-425:         <div class="step"><h3>Scope + price</h3><p>I send a short written scope, timeline, and fixed price.</p></div>
-426:         <div class="step"><h3>Build + review</h3><p>I build, you review, and we do the agreed revisions.</p></div>
-427:         <div class="step"><h3>Launch + support</h3><p>I launch the site, train you, and stay available for 30 days.</p></div>
-428:       </div>
-429:     </div>
-430:   </section>
-431: 
-432:   <section>
-433:     <div class="wrap">
-434:       <div class="eyebrow">FAQ</div>
-435:       <h2>Common questions</h2>
-436:       <div class="faq">
-437:         <details>
-438:           <summary>How much does a website cost in Port Harcourt?</summary>
-439:           <p>A Business Website starts at <strong>₦300,000</strong> for up to 5 pages, and an Ecommerce Starter store starts at <strong>₦500,000</strong> for up to 20 products. These are fixed starting prices. The final quote depends on your pages, products, and features, and I send a short written scope, timeline, and fixed price before any work begins. Both include your domain and standard hosting for the first year.</p>
-440:         </details>
-441:         <details>
-442:           <summary>Are the domain and hosting included in the price?</summary>
-443:           <p>Yes. Both packages include your domain and standard hosting for the first year. After that, you pay the renewals. Optional monthly maintenance does not include hosting.</p>
-444:         </details>
-445:         <details>
-446:           <summary>How long does it take to build a website?</summary>
-447:           <p>A Business Website takes 7 to 10 working days. An Ecommerce Starter store takes 14 to 21 working days. The exact timeline is confirmed in the written scope before we start.</p>
-448:         </details>
-449:         <details>
-450:           <summary>What is included in the Business Website package?</summary>
-451:           <p>Up to 5 pages, a mobile responsive design, a contact form with WhatsApp and call buttons, Google Maps, basic SEO setup, one round of revisions, training so you can edit your content yourself, and your domain and standard hosting for the first year.</p>
-452:         </details>
-453:         <details>
-454:           <summary>Can you build an ecommerce store for my business?</summary>
-455:           <p>Yes. The Ecommerce Starter package includes up to 20 products, a cart, checkout and payments, delivery options, two rounds of revisions, training so you can manage products and orders yourself, and your domain and standard hosting for the first year.</p>
-456:         </details>
-457:         <details>
-458:           <summary>How do payments work on an online store?</summary>
-459:           <p>Customers pay at checkout through a payment provider connected to your own account, so the money goes straight to you. For Nigerian businesses my default is Flutterwave, and I can set up Paystack or another provider if you prefer. Businesses registered in a country Stripe supports can use Stripe.</p>
-460:         </details>
-461:         <details>
-462:           <summary>Will I be able to update the website myself?</summary>
-463:           <p>Yes. Every package includes training so you can edit content on your own, and I stay available for 30 days after launch. If you would rather not handle it, optional monthly maintenance from ₦25,000 covers updates, backups, security, and small edits. It does not cover hosting renewals, which are paid separately after the first year.</p>
-464:         </details>
-465:         <details>
-466:           <summary>Do you work with clients outside Port Harcourt?</summary>
-467:           <p>Yes. I’m based in Nigeria and work with clients locally and remotely, in Nigeria and abroad. WhatsApp works from anywhere, so we can start the conversation whenever suits you.</p>
-468:         </details>
-469:         <details>
-470:           <summary>How do we start?</summary>
-471:           <p>WhatsApp me the word <strong>SITE</strong> and tell me what your business does. I’ll reply with the next steps.</p>
-472:         </details>
-473:       </div>
-474:     </div>
-475:   </section>
-476: 
-477:   <section id="contact">
-478:     <div class="wrap">
-479:       <div class="contact">
-480:         <div>
-481:           <div class="eyebrow">Contact</div>
-482:           <h2>Need a website?</h2>
-483:           <p>Message me on WhatsApp. Tell me your business type, what you sell, and whether you need a business site or an online store.</p>
-484:           <div class="cta">
-485:             <a class="btn" href="https://wa.me/2349169472000?text=Hi%20Fritt%2C%20I%20need%20a%20website." target="_blank" rel="noopener">WhatsApp +234 916 947 2000</a>
-486:             <a class="btn alt" href="tel:+2349169472000">Call</a>
-487:           </div>
-488:         </div>
-489:         <div>
-490:           <p><strong>Fritt</strong><br>Founded by Jordan Sede<br>Based in Nigeria<br>Working locally and remotely.</p>
-491:           <p>WhatsApp: +234 916 947 2000</p>
-492:         </div>
-493:       </div>
-494:     </div>
-495:   </section>
-496: </main>
-497: 
-498: <footer>
-499:   <div class="wrap">© <span id="yr"></span> Fritt. Concept demos are anonymised and not affiliated with any real business.</div>
-500: </footer>
-501: <script>document.getElementById("yr").textContent = new Date().getFullYear();</script>
-502: </body>
-503: </html>
+  7: <title>Website Developer in Port Harcourt | Fritt</title>
+  8: <link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg">
+  9: <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+ 10: <link rel="icon" href="/favicon.ico" sizes="any">
+ 11: <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+ 12: <link rel="manifest" href="/site.webmanifest">
+ 13: <meta name="theme-color" content="#0f2748">
+ 14: <meta name="description" content="Fritt builds business websites and ecommerce stores in Port Harcourt. Fixed prices from ₦300,000, mobile ready, with WhatsApp enquiry buttons.">
+ 15: <link rel="canonical" href="https://fritt.org/">
+ 16: <meta property="og:title" content="Website Developer in Port Harcourt | Fritt">
+ 17: <meta property="og:site_name" content="Fritt">
+ 18: <meta name="twitter:title" content="Website Developer in Port Harcourt | Fritt">
+ 19: <meta property="og:description" content="Fritt builds business websites and ecommerce stores in Port Harcourt. Fixed prices from ₦300,000, mobile ready, with WhatsApp enquiry buttons.">
+ 20: <meta name="twitter:description" content="Fritt builds business websites and ecommerce stores in Port Harcourt. Fixed prices from ₦300,000, mobile ready, with WhatsApp enquiry buttons.">
+ 21: <meta property="og:url" content="https://fritt.org/">
+ 22: <meta property="og:type" content="website">
+ 23: <meta property="og:image" content="https://fritt.org/og.png">
+ 24: <meta property="og:image:width" content="1200">
+ 25: <meta property="og:image:height" content="630">
+ 26: <meta property="og:image:alt" content="Fritt — business websites and ecommerce stores">
+ 27: <meta name="twitter:card" content="summary_large_image">
+ 28: <meta name="twitter:image" content="https://fritt.org/og.png">
+ 29: <style>
+ 30: :root{
+ 31:   --navy:#0f2748;--green:#1f7a4d;--gold:#c08a2e;--soft:#f5f8fb;
+ 32:   --muted:#5d6b7c;--line:#e3e9f0;
+ 33: }
+ 34: *{box-sizing:border-box}
+ 35: html{scroll-behavior:smooth}
+ 36: body{margin:0;background:#fff;color:var(--navy);font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.65}
+ 37: a{color:inherit}
+ 38: .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+ 39: header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+ 40: .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+ 41: .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:.02em}
+ 42: .logo-mark{width:38px;height:38px;border-radius:10px;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:Georgia,serif;font-weight:700;border-bottom:3px solid var(--gold)}
+ 43: .logo small{display:block;font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600}
+ 44: nav a.link{text-decoration:none;margin-left:22px;font-size:.92rem;font-weight:600}
+ 45: .btn{display:inline-block;padding:13px 22px;border-radius:10px;text-decoration:none;font-weight:700;font-size:.94rem;border:2px solid var(--green);background:var(--green);color:#fff;transition:.2s}
+ 46: .btn:hover{transform:translateY(-2px)}
+ 47: .btn.alt{background:#fff;color:var(--navy);border-color:var(--navy)}
+ 48: .btn.alt:hover{background:var(--navy);color:#fff}
+ 49: .btn.small{padding:9px 16px;font-size:.86rem}
+ 50: .hero{padding:80px 0 70px;background:radial-gradient(circle at 88% 12%,#eaf3ff 0 220px,transparent 221px),radial-gradient(circle at 8% 85%,#eaf7ef 0 170px,transparent 171px)}
+ 51: .hero-grid{display:grid;gap:38px;align-items:center}
+ 52: @media(min-width:880px){.hero-grid{grid-template-columns:1.2fr .8fr}}
+ 53: .kicker{color:var(--gold);font-weight:800;letter-spacing:.22em;text-transform:uppercase;font-size:.76rem}
+ 54: h1{font-size:clamp(2.3rem,5.8vw,4rem);line-height:1.06;letter-spacing:-.03em;margin:14px 0 18px}
+ 55: h1 em{font-style:normal;color:var(--green)}
+ 56: .lead{font-size:1.12rem;color:var(--muted);max-width:54ch;margin:0 0 26px}
+ 57: .cta{display:flex;gap:12px;flex-wrap:wrap}
+ 58: .hero-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:0 16px 44px rgba(15,39,72,.08)}
+ 59: .hero-card h3{margin:0 0 12px;font-size:1.05rem}
+ 60: .hero-card ul{margin:0;padding-left:20px;color:var(--muted);font-size:.94rem}
+ 61: .hero-card li{margin:6px 0}
+ 62: section{padding:74px 0}
+ 63: .soft{background:var(--soft)}
+ 64: .eyebrow{color:var(--gold);font-weight:800;letter-spacing:.22em;text-transform:uppercase;font-size:.76rem}
+ 65: h2{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin:10px 0 12px;letter-spacing:-.02em}
+ 66: .sub{color:var(--muted);max-width:60ch;margin:0 0 34px}
+ 67: .grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+ 68: .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;transition:.2s}
+ 69: .card:hover{border-color:var(--green);box-shadow:0 12px 30px rgba(15,39,72,.08);transform:translateY(-3px)}
+ 70: .card .icon{font-size:1.7rem}
+ 71: .card h3{margin:12px 0 6px;font-size:1.1rem}
+ 72: .card p{margin:0;color:var(--muted);font-size:.95rem}
+ 73: .packages{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+ 74: .package{background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px;position:relative}
+ 75: .package.featured{border-color:var(--green);box-shadow:0 16px 40px rgba(31,122,77,.12)}
+ 76: .badge{position:absolute;top:-13px;left:24px;background:var(--green);color:#fff;padding:5px 12px;border-radius:999px;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+ 77: .price{font-size:1.9rem;font-weight:800;line-height:1.1;margin:12px 0 2px}
+ 78: .price span{font-size:.92rem;color:var(--muted);font-weight:600}
+ 79: .package ul{padding-left:20px;color:var(--muted);margin:16px 0 22px}
+ 80: .package li{margin:7px 0}
+ 81: .portfolio{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+ 82: .project{display:block;text-decoration:none;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff;transition:.2s}
+ 83: .project:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(15,39,72,.08)}
+ 84: .project-top{height:140px;background:linear-gradient(135deg,var(--navy),#1f5fa8);display:grid;place-items:center;color:#fff;font-family:Georgia,serif;font-size:1.35rem}
+ 85: .project:nth-child(2) .project-top{background:linear-gradient(135deg,#1f7a4d,#3aa76d)}
+ 86: .project:nth-child(3) .project-top{background:linear-gradient(135deg,#8a5a1f,#c08a2e)}
+ 87: .project:nth-child(4) .project-top{background:linear-gradient(135deg,#1f3a5f,#0f2748)}
+ 88: .project-body{padding:18px}
+ 89: .project-body small{display:inline-block;background:#eaf7ef;color:var(--green);padding:4px 10px;border-radius:999px;font-weight:800;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase}
+ 90: .project-body h3{margin:10px 0 6px;font-size:1rem}
+ 91: .project-body p{margin:0;color:var(--muted);font-size:.9rem}
+ 92: .process{counter-reset:step}
+ 93: .step{position:relative;padding:24px 24px 24px 78px;background:#fff;border:1px solid var(--line);border-radius:18px}
+ 94: .step::before{counter-increment:step;content:counter(step);position:absolute;left:22px;top:22px;width:42px;height:42px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:800}
+ 95: .step h3{margin:0 0 6px;font-size:1.02rem}
+ 96: .step p{margin:0;color:var(--muted);font-size:.94rem}
+ 97: .faq{display:grid;gap:12px}
+ 98: details{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:#fff}
+ 99: summary{font-weight:800;cursor:pointer;font-size:.98rem}
+100: details p{color:var(--muted);margin:10px 0 0;font-size:.94rem}
+101: .contact{background:var(--navy);color:#fff;border-radius:26px;padding:44px 30px;display:grid;gap:24px}
+102: @media(min-width:820px){.contact{grid-template-columns:1.2fr .8fr;padding:52px}}
+103: .contact p{color:rgba(255,255,255,.78);max-width:52ch;font-size:.98rem}
+104: .contact a.btn{background:var(--gold);border-color:var(--gold);color:#1b1305}
+105: .contact a.btn.alt{background:transparent;color:#fff;border-color:#fff}
+106: footer{border-top:1px solid var(--line);padding:28px 22px;color:var(--muted);font-size:.88rem;text-align:center}
+107: footer .frittLinks{margin-top:8px}
+108: footer .frittLinks a{text-decoration:none;font-weight:600}
+109: @media(max-width:680px){
+110:   nav a.link{display:none}
+111:   .hero{padding:52px 0 56px}
+112:   section{padding:54px 0}
+113: }
+114: .package .addon{
+115:   font-size:.9rem;
+116:   color:var(--muted);
+117:   background:#fff8e6;
+118:   border:1px solid #f0dfb2;
+119:   padding:12px 14px;
+120:   border-radius:12px;
+121:   margin:0 0 20px;
+122: }
+123: .package .addon strong{color:var(--navy)}
+124: </style>
+125: <script type="application/ld+json">
+126: {
+127:   "@context": "https://schema.org",
+128:   "@type": "Organization",
+129:   "name": "Fritt",
+130:   "url": "https://fritt.org/",
+131:   "logo": "https://fritt.org/og.png",
+132:   "image": "https://fritt.org/og.png",
+133:   "description": "Fritt builds business websites and ecommerce stores for small businesses in Port Harcourt, Nigeria, with fixed prices and WhatsApp enquiry buttons.",
+134:   "telephone": "+2349169472000",
+135:   "founder": {
+136:     "@type": "Person",
+137:     "name": "Jordan Sede"
+138:   },
+139:   "address": {
+140:     "@type": "PostalAddress",
+141:     "addressLocality": "Port Harcourt",
+142:     "addressRegion": "Rivers State",
+143:     "addressCountry": "NG"
+144:   },
+145:   "areaServed": [
+146:     {
+147:       "@type": "City",
+148:       "name": "Port Harcourt"
+149:     },
+150:     {
+151:       "@type": "Country",
+152:       "name": "Nigeria"
+153:     }
+154:   ]
+155: }
+156: </script>
+157: <script type="application/ld+json">
+158: {
+159:   "@context": "https://schema.org",
+160:   "@type": "WebSite",
+161:   "name": "Fritt",
+162:   "url": "https://fritt.org/",
+163:   "inLanguage": "en",
+164:   "publisher": {
+165:     "@type": "Organization",
+166:     "name": "Fritt",
+167:     "url": "https://fritt.org/"
+168:   }
+169: }
+170: </script>
+171: <script type="application/ld+json">
+172: {
+173:   "@context": "https://schema.org",
+174:   "@type": "FAQPage",
+175:   "mainEntity": [
+176:     {
+177:       "@type": "Question",
+178:       "name": "How much does a website cost in Port Harcourt?",
+179:       "acceptedAnswer": {
+180:         "@type": "Answer",
+181:         "text": "A Business Website starts at ₦300,000 for up to 5 pages, and an Ecommerce Starter store starts at ₦500,000 for up to 20 products. These are fixed starting prices. The final quote depends on your pages, products, and features, and I send a short written scope, timeline, and fixed price before any work begins. Both include your domain and standard hosting for the first year."
+182:       }
+183:     },
+184:     {
+185:       "@type": "Question",
+186:       "name": "Are the domain and hosting included in the price?",
+187:       "acceptedAnswer": {
+188:         "@type": "Answer",
+189:         "text": "Yes. Both packages include your domain and standard hosting for the first year. After that, you pay the renewals. Optional monthly maintenance does not include hosting."
+190:       }
+191:     },
+192:     {
+193:       "@type": "Question",
+194:       "name": "How long does it take to build a website?",
+195:       "acceptedAnswer": {
+196:         "@type": "Answer",
+197:         "text": "A Business Website takes 7 to 10 working days. An Ecommerce Starter store takes 14 to 21 working days. The exact timeline is confirmed in the written scope before we start."
+198:       }
+199:     },
+200:     {
+201:       "@type": "Question",
+202:       "name": "What is included in the Business Website package?",
+203:       "acceptedAnswer": {
+204:         "@type": "Answer",
+205:         "text": "Up to 5 pages, a mobile responsive design, a contact form with WhatsApp and call buttons, Google Maps, basic SEO setup, one round of revisions, training so you can edit your content yourself, and your domain and standard hosting for the first year."
+206:       }
+207:     },
+208:     {
+209:       "@type": "Question",
+210:       "name": "Can you build an ecommerce store for my business?",
+211:       "acceptedAnswer": {
+212:         "@type": "Answer",
+213:         "text": "Yes. The Ecommerce Starter package includes up to 20 products, a cart, checkout and payments, delivery options, two rounds of revisions, training so you can manage products and orders yourself, and your domain and standard hosting for the first year."
+214:       }
+215:     },
+216:     {
+217:       "@type": "Question",
+218:       "name": "How do payments work on an online store?",
+219:       "acceptedAnswer": {
+220:         "@type": "Answer",
+221:         "text": "Customers pay at checkout through a payment provider connected to your own account, so the money goes straight to you. For Nigerian businesses my default is Flutterwave, and I can set up Paystack or another provider if you prefer. Businesses registered in a country Stripe supports can use Stripe."
+222:       }
+223:     },
+224:     {
+225:       "@type": "Question",
+226:       "name": "Will I be able to update the website myself?",
+227:       "acceptedAnswer": {
+228:         "@type": "Answer",
+229:         "text": "Yes. Every package includes training so you can edit content on your own, and I stay available for 30 days after launch. If you would rather not handle it, optional monthly maintenance from ₦25,000 covers updates, backups, security, and small edits. It does not cover hosting renewals, which are paid separately after the first year."
+230:       }
+231:     },
+232:     {
+233:       "@type": "Question",
+234:       "name": "Do you work with clients outside Port Harcourt?",
+235:       "acceptedAnswer": {
+236:         "@type": "Answer",
+237:         "text": "Yes. I’m based in Nigeria and work with clients locally and remotely, in Nigeria and abroad. WhatsApp works from anywhere, so we can start the conversation whenever suits you."
+238:       }
+239:     },
+240:     {
+241:       "@type": "Question",
+242:       "name": "How do we start?",
+243:       "acceptedAnswer": {
+244:         "@type": "Answer",
+245:         "text": "WhatsApp me the word SITE and tell me what your business does. I’ll reply with the next steps."
+246:       }
+247:     }
+248:   ]
+249: }
+250: </script>
+251: </head>
+252: <body>
+253: <header>
+254:   <div class="wrap nav">
+255:     <a class="logo" href="#top">
+256:       <span class="logo-mark">F</span>
+257:       <span><b>Fritt</b><small>Websites by Jordan Sede</small></span>
+258:     </a>
+259:     <nav>
+260:       <a class="link" href="#services">Services</a>
+261:       <a class="link" href="#packages">Packages</a>
+262:       <a class="link" href="#work">Work</a>
+263:       <a class="link" href="#contact">Contact</a>
+264:       <a class="btn small" href="https://wa.me/2349169472000?text=Hi%20Fritt%2C%20I%20need%20a%20website." target="_blank" rel="noopener">WhatsApp</a>
+265:     </nav>
+266:   </div>
+267: </header>
+268: 
+269: <main id="top">
+270:   <section class="hero">
+271:     <div class="wrap hero-grid">
+272:       <div>
+273:         <div class="kicker">Business Websites · Ecommerce Stores</div>
+274:         <h1>Website Design and Ecommerce Development in Port Harcourt</h1>
+275:         <p class="lead">I’m Jordan, founder of Fritt. I build business websites and ecommerce stores that help companies look credible, get found online, and receive more enquiries.</p>
+276:         <div class="cta">
+277:           <a class="btn" href="https://wa.me/2349169472000?text=Hi%20Fritt%2C%20I%20need%20a%20website." target="_blank" rel="noopener">WhatsApp me SITE</a>
+278:           <a class="btn alt" href="#packages">See packages</a>
+279:         </div>
+280:       </div>
+281:       <aside class="hero-card">
+282:         <h3>What you get</h3>
+283:         <ul>
+284:           <li>Mobile-friendly design</li>
+285:           <li>WhatsApp and call buttons</li>
+286:           <li>Basic SEO setup</li>
+287:           <li>Google Maps and contact form</li>
+288:           <li>Training so you can edit content</li>
+289:           <li>Domain and standard hosting for the first year</li>
+290:           <li>Optional monthly maintenance</li>
+291:         </ul>
+292:       </aside>
+293:     </div>
+294:   </section>
+295: 
+296:   <section id="services">
+297:     <div class="wrap">
+298:       <div class="eyebrow">Services</div>
+299:         <h2>Website design and ecommerce services in Port Harcourt</h2>
+300:         <p class="sub">Websites built to look credible, work well on mobile, and make it easy for customers to message you on WhatsApp. Read more about <a href="/website-design-port-harcourt.html">website design</a> and <a href="/ecommerce-website-developer-port-harcourt.html">ecommerce website development</a> in Port Harcourt, or <a href="/website-design-for-small-businesses-nigeria.html">website design for small businesses in Nigeria</a>.</p>
+301:         <div class="grid">
+302:           <div class="card">
+303:             <div class="icon">🌐</div>
+304:             <h3>Business Website Design</h3>
+305:             <p>A professional site for a company that needs to look credible, show services, and receive enquiries.</p>
+306:           </div>
+307:           <div class="card">
+308:             <div class="icon">🛒</div>
+309:             <h3>Ecommerce Store Development</h3>
+310:             <p>An online store with products, payments, delivery options, and a simple way to manage orders.</p>
+311:           </div>
+312:         </div>
+313:       </div>
+314:   </section>
+315: 
+316:   <section id="packages" class="soft">
+317:     <div class="wrap">
+318:       <div class="eyebrow">Packages</div>
+319:       <h2>Pricing</h2>
+320:       <p class="sub">Fixed starting prices. Final quote depends on pages, products, and features.</p>
+321:       <div class="packages">
+322:         <article class="package">
+323:           <h3>Business Website</h3>
+324:           <div class="price">₦300,000</div>
+325:           <ul>
+326:             <li>Up to 5 pages</li>
+327:             <li>Mobile responsive</li>
+328:             <li>Contact form + WhatsApp</li>
+329:             <li>Google Maps + basic SEO</li>
+330:             <li>1 round of revisions</li>
+331:             <li>7–10 working days</li>
+332:             <li>Training so you can edit content yourself</li>
+333:             <li>Domain and standard hosting included for the first year</li>
+334:           </ul>
+335:           <p class="addon">Optional: monthly maintenance from <strong>₦25,000</strong> a month includes updates, backups, security, and small edits. Domain and hosting renewals after the first year are paid separately.</p>
+336:           <a class="btn" href="https://wa.me/2349169472000?text=Hi%20Fritt%2C%20I%20want%20the%20Business%20Website%20package." target="_blank" rel="noopener">Start Business Website</a>
+337:         </article>
+338: 
+339:         <article class="package featured">
+340:           <span class="badge">Popular</span>
+341:           <h3>Ecommerce Starter</h3>
+342:           <div class="price">₦500,000</div>
+343:           <ul>
+344:             <li>Up to 20 products</li>
+345:             <li>Cart, checkout, payments</li>
+346:             <li>Delivery options</li>
+347:             <li>Product management training</li>
+348:             <li>2 rounds of revisions</li>
+349:             <li>14–21 working days</li>
+350:             <li>Training so you can manage orders yourself</li>
+351:             <li>Domain and standard hosting included for the first year</li>
+352:           </ul>
+353:           <p class="addon">Optional: monthly maintenance from <strong>₦25,000/month</strong> includes updates, backups, security, and small edits. Domain and hosting renewals after the first year are paid separately.</p>
+354:           <a class="btn" href="https://wa.me/2349169472000?text=Hi%20Fritt%2C%20I%20want%20the%20Ecommerce%20Starter%20package." target="_blank" rel="noopener">Start Ecommerce Store</a>
+355:         </article>
+356:       </div>
+357:     </div>
+358:   </section>
+359: 
+360:   <section id="work">
+361:     <div class="wrap">
+362:       <div class="eyebrow">Work</div>
+363:       <h2>Portfolio</h2>
+364:       <div class="portfolio">
+365:         <a class="project" href="https://tracker.fritt.org" target="_blank" rel="noopener">
+366:           <div class="project-top">Fritt Tracker</div>
+367:           <div class="project-body">
+368:             <small>Live product</small>
+369:             <h3>Fritt Tracker</h3>
+370:             <p>A live product built under Fritt. Product thinking, UI, and full-stack delivery.</p>
+371:           </div>
+372:         </a>
+373: 
+374:         <a class="project" href="/concepts/property-advisory.html">
+375:           <div class="project-top">Property Advisory</div>
+376:           <div class="project-body">
+377:             <small>Concept build</small>
+378:             <h3>Property advisory firm</h3>
+379:             <p>Concept for a real estate valuer and advisory firm.</p>
+380:           </div>
+381:         </a>
+382: 
+383:         <a class="project" href="/concepts/food-supply.html">
+384:           <div class="project-top">Food Supply</div>
+385:           <div class="project-body">
+386:             <small>Concept build</small>
+387:             <h3>Foodstuff supply business</h3>
+388:             <p>Concept for a local food supply company. Clean, warm, enquiry-focused.</p>
+389:           </div>
+390:         </a>
+391: 
+392:         <a class="project" href="/concepts/realty.html">
+393:           <div class="project-top">Realty</div>
+394:           <div class="project-body">
+395:             <small>Concept build</small>
+396:             <h3>Real estate agency</h3>
+397:             <p>Concept for a property agency with listings, gallery, and WhatsApp enquiries.</p>
+398:           </div>
+399:         </a>
+400:       </div>
+401:     </div>
+402:   </section>
+403: 
+404:   <section class="soft">
+405:     <div class="wrap">
+406:       <div class="eyebrow">Process</div>
+407:       <h2>How it works</h2>
+408:       <div class="grid process">
+409:         <div class="step"><h3>Message me</h3><p>Tell me what your business does and what you need the site to do.</p></div>
+410:         <div class="step"><h3>Scope + price</h3><p>I send a short written scope, timeline, and fixed price.</p></div>
+411:         <div class="step"><h3>Build + review</h3><p>I build, you review, and we do the agreed revisions.</p></div>
+412:         <div class="step"><h3>Launch + support</h3><p>I launch the site, train you, and stay available for 30 days.</p></div>
+413:       </div>
+414:     </div>
+415:   </section>
+416: 
+417:   <section>
+418:     <div class="wrap">
+419:       <div class="eyebrow">FAQ</div>
+420:       <h2>Common questions</h2>
+421:       <div class="faq">
+422:         <details>
+423:           <summary>How much does a website cost in Port Harcourt?</summary>
+424:           <p>A Business Website starts at <strong>₦300,000</strong> for up to 5 pages, and an Ecommerce Starter store starts at <strong>₦500,000</strong> for up to 20 products. These are fixed starting prices. The final quote depends on your pages, products, and features, and I send a short written scope, timeline, and fixed price before any work begins. Both include your domain and standard hosting for the first year.</p>
+425:         </details>
+426:         <details>
+427:           <summary>Are the domain and hosting included in the price?</summary>
+428:           <p>Yes. Both packages include your domain and standard hosting for the first year. After that, you pay the renewals. Optional monthly maintenance does not include hosting.</p>
+429:         </details>
+430:         <details>
+431:           <summary>How long does it take to build a website?</summary>
+432:           <p>A Business Website takes 7 to 10 working days. An Ecommerce Starter store takes 14 to 21 working days. The exact timeline is confirmed in the written scope before we start.</p>
+433:         </details>
+434:         <details>
+435:           <summary>What is included in the Business Website package?</summary>
+436:           <p>Up to 5 pages, a mobile responsive design, a contact form with WhatsApp and call buttons, Google Maps, basic SEO setup, one round of revisions, training so you can edit your content yourself, and your domain and standard hosting for the first year.</p>
+437:         </details>
+438:         <details>
+439:           <summary>Can you build an ecommerce store for my business?</summary>
+440:           <p>Yes. The Ecommerce Starter package includes up to 20 products, a cart, checkout and payments, delivery options, two rounds of revisions, training so you can manage products and orders yourself, and your domain and standard hosting for the first year.</p>
+441:         </details>
+442:         <details>
+443:           <summary>How do payments work on an online store?</summary>
+444:           <p>Customers pay at checkout through a payment provider connected to your own account, so the money goes straight to you. For Nigerian businesses my default is Flutterwave, and I can set up Paystack or another provider if you prefer. Businesses registered in a country Stripe supports can use Stripe.</p>
+445:         </details>
+446:         <details>
+447:           <summary>Will I be able to update the website myself?</summary>
+448:           <p>Yes. Every package includes training so you can edit content on your own, and I stay available for 30 days after launch. If you would rather not handle it, optional monthly maintenance from ₦25,000 covers updates, backups, security, and small edits. It does not cover hosting renewals, which are paid separately after the first year.</p>
+449:         </details>
+450:         <details>
+451:           <summary>Do you work with clients outside Port Harcourt?</summary>
+452:           <p>Yes. I’m based in Nigeria and work with clients locally and remotely, in Nigeria and abroad. WhatsApp works from anywhere, so we can start the conversation whenever suits you.</p>
+453:         </details>
+454:         <details>
+455:           <summary>How do we start?</summary>
+456:           <p>WhatsApp me the word <strong>SITE</strong> and tell me what your business does. I’ll reply with the next steps.</p>
+457:         </details>
+458:       </div>
+459:     </div>
+460:   </section>
+461: 
+462:   <section id="contact">
+463:     <div class="wrap">
+464:       <div class="contact">
+465:         <div>
+466:           <div class="eyebrow">Contact</div>
+467:           <h2>Need a website?</h2>
+468:           <p>Message me on WhatsApp. Tell me your business type, what you sell, and whether you need a business site or an online store.</p>
+469:           <div class="cta">
+470:             <a class="btn" href="https://wa.me/2349169472000?text=Hi%20Fritt%2C%20I%20need%20a%20website." target="_blank" rel="noopener">WhatsApp +234 916 947 2000</a>
+471:             <a class="btn alt" href="tel:+2349169472000">Call</a>
+472:           </div>
+473:         </div>
+474:         <div>
+475:           <p><strong>Fritt</strong><br>Founded by Jordan Sede<br>Based in Nigeria<br>Working locally and remotely.</p>
+476:           <p>WhatsApp: +234 916 947 2000</p>
+477:         </div>
+478:       </div>
+479:     </div>
+480:   </section>
+481: </main>
+482: 
+483: <footer>
+484:   <div class="wrap">
+485:     © <span id="yr"></span> Fritt. Concept demos are anonymised and not affiliated with any real business.
+486:     <div class="frittLinks">
+487:       <a href="https://fritt.org">Fritt</a> ·
+488:       <a href="https://tracker.fritt.org">Fritt Tracker</a> ·
+489:       <a href="https://roastroom.fritt.org">The Roast Room</a>
+490:     </div>
+491:   </div>
+492: </footer>
+493: <script>document.getElementById("yr").textContent = new Date().getFullYear();</script>
+494: </body>
+495: </html>
 
 
 
