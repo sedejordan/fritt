@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Blog | Website, Ecommerce & Search Guides | Fritt</title>
+<link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0f2748">
+<meta name="description" content="Practical guides on websites, online stores, and search — written for Nigerian business owners, not developers. From Fritt, website design in Port Harcourt.">
+<link rel="canonical" href="https://fritt.org/blog">
+<meta property="og:title" content="Blog | Website, Ecommerce & Search Guides | Fritt">
+<meta property="og:site_name" content="Fritt">
+<meta property="og:description" content="Practical guides on websites, online stores, and search — written for Nigerian business owners, not developers.">
+<meta name="twitter:title" content="Blog | Website, Ecommerce & Search Guides | Fritt">
+<meta name="twitter:description" content="Practical guides on websites, online stores, and search — written for Nigerian business owners, not developers.">
+<meta property="og:url" content="https://fritt.org/blog">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://fritt.org/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Fritt — websites that convert">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://fritt.org/og.png">
+<meta name="twitter:image:alt" content="Fritt — websites that convert">
+<style>
+:root{
+  --navy:#0f2748;--green:#1f7a4d;--gold:#c08a2e;--soft:#f5f8fb;
+  --muted:#5d6b7c;--line:#e3e9f0;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--navy);font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.65}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:14px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:.02em}
+.logo-mark{width:38px;height:38px;border-radius:10px;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:Georgia,serif;font-weight:700;border-bottom:3px solid var(--gold)}
+.logo small{display:block;font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600}
+nav a.link{text-decoration:none;margin-left:22px;font-size:.92rem;font-weight:600}
+nav a.link:hover{color:var(--green)}
+.btn{display:inline-block;padding:13px 22px;border-radius:10px;text-decoration:none;font-weight:700;font-size:.94rem;border:2px solid var(--green);background:var(--green);color:#fff;transition:.2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.alt{background:#fff;color:var(--navy);border-color:var(--navy)}
+.btn.alt:hover{background:var(--navy);color:#fff}
+.blog-hero{padding:80px 0 20px;background:radial-gradient(circle at 88% 12%,#eaf3ff 0 220px,transparent 221px),radial-gradient(circle at 8% 85%,#eaf7ef 0 170px,transparent 171px)}
+.kicker{color:var(--gold);font-weight:800;letter-spacing:.22em;text-transform:uppercase;font-size:.76rem}
+h1{font-size:clamp(2.3rem,5.8vw,4rem);line-height:1.06;letter-spacing:-.03em;margin:14px 0 18px}
+h1 em{font-style:normal;color:var(--green)}
+.lead{font-size:1.12rem;color:var(--muted);max-width:54ch;margin:0 0 26px}
+section{padding:60px 0 74px}
+.soft{background:var(--soft)}
+h2{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin:10px 0 12px;letter-spacing:-.02em}
+.sub{color:var(--muted);max-width:60ch;margin:0 0 34px}
+.blog-grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.blog-card{display:block;text-decoration:none;border:1px solid var(--line);border-radius:18px;padding:26px;background:#fff;transition:.2s;position:relative}
+.blog-card:hover{border-color:var(--gold);box-shadow:0 12px 30px rgba(15,39,72,.08);transform:translateY(-3px)}
+.blog-card .chip{display:inline-block;background:#eaf7ef;color:var(--green);padding:4px 10px;border-radius:999px;font-weight:800;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+.blog-card h3{margin:0 0 8px;font-size:1.12rem;line-height:1.35;color:var(--navy)}
+.blog-card p{margin:0;color:var(--muted);font-size:.95rem}
+.blog-card .read{display:inline-block;margin-top:16px;color:var(--gold);font-weight:800;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase}
+footer{border-top:1px solid var(--line);padding:32px 22px;color:var(--muted);font-size:.88rem;text-align:center}
+footer .frittLinks{margin-top:10px}
+footer .frittLinks a{text-decoration:none;font-weight:600}
+footer .socials{margin-top:14px;display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+footer .socials a{text-decoration:none;font-weight:600;color:var(--muted)}
+footer .socials a:hover{color:var(--navy)}
+@media(max-width:680px){
+  .nav{height:auto;padding:14px 0;flex-wrap:wrap;justify-content:center;gap:6px}
+  .logo{width:100%;justify-content:center}
+  nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px}
+  nav a.link{margin-left:0;font-size:.85rem}
+  .blog-hero{padding:52px 0 16px}
+  section{padding:44px 0 54px}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Blog | Fritt",
+  "url": "https://fritt.org/blog",
+  "description": "Practical guides on websites, online stores, and search — written for Nigerian business owners, not developers.",
+  "inLanguage": "en",
+  "publisher": {
+    "@type": "ProfessionalService",
+    "name": "Fritt",
+    "url": "https://fritt.org/",
+    "telephone": "+2349169472000",
+    "email": "business@fritt.org"
+  },
+  "hasPart": [
+    {
+      "@type": "Article",
+      "headline": "Website design in Port Harcourt",
+      "url": "https://fritt.org/website-design-port-harcourt"
+    },
+    {
+      "@type": "Article",
+      "headline": "Website design for small businesses in Nigeria",
+      "url": "https://fritt.org/website-design-for-small-businesses-nigeria"
+    },
+    {
+      "@type": "Article",
+      "headline": "Online store development in Port Harcourt",
+      "url": "https://fritt.org/ecommerce-website-developer-port-harcourt"
+    },
+    {
+      "@type": "Article",
+      "headline": "How to accept payments on a Nigerian website",
+      "url": "https://fritt.org/how-to-accept-payments-on-a-nigerian-website"
+    },
+    {
+      "@type": "Article",
+      "headline": "Shopify vs a custom built store for Nigerian sellers",
+      "url": "https://fritt.org/shopify-vs-custom-built-store-nigeria"
+    },
+    {
+      "@type": "Article",
+      "headline": "Do small businesses in Port Harcourt need a website?",
+      "url": "https://fritt.org/do-small-businesses-in-port-harcourt-need-a-website"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Fritt",
+      "item": "https://fritt.org/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://fritt.org/blog"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="/">
+      <span class="logo-mark">F</span>
+      <span><b>Fritt</b><small>Websites that convert</small></span>
+    </a>
+    <nav>
+      <a class="link" href="/#services">Services</a>
+      <a class="link" href="/#work">Work</a>
+      <a class="link" href="/blog">Blog</a>
+      <a class="link" href="/#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="blog-hero">
+    <div class="wrap">
+      <div class="kicker">Blog</div>
+      <h1>Guides for getting your business <em>online.</em></h1>
+      <p class="lead">Practical articles on websites, online stores, and search — written for Nigerian business owners, not developers.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="blog-grid">
+
+        <a class="blog-card" href="/website-design-port-harcourt">
+          <span class="chip">Guide</span>
+          <h3>Website design in Port Harcourt</h3>
+          <p>What to expect when you hire a local web designer, how to choose one, and what a credible business website should include.</p>
+          <span class="read">Read →</span>
+        </a>
+
+        <a class="blog-card" href="/website-design-for-small-businesses-nigeria">
+          <span class="chip">Guide</span>
+          <h3>Website design for small businesses in Nigeria</h3>
+          <p>A practical guide to getting online as a small Nigerian business — what you need, what you don't, and what to look for.</p>
+          <span class="read">Read →</span>
+        </a>
+
+        <a class="blog-card" href="/ecommerce-website-developer-port-harcourt">
+          <span class="chip">Ecommerce</span>
+          <h3>Online store development in Port Harcourt</h3>
+          <p>How to plan, build and launch an online store that accepts payments and handles orders without the headache.</p>
+          <span class="read">Read →</span>
+        </a>
+
+        <a class="blog-card" href="/how-to-accept-payments-on-a-nigerian-website">
+          <span class="chip">Payments</span>
+          <h3>How to accept payments on a Nigerian website</h3>
+          <p>The practical options for taking payments online in Nigeria — Paystack, Flutterwave, and how to set each one up.</p>
+          <span class="read">Read →</span>
+        </a>
+
+        <a class="blog-card" href="/shopify-vs-custom-built-store-nigeria">
+          <span class="chip">Ecommerce</span>
+          <h3>Shopify vs a custom-built store in Nigeria</h3>
+          <p>An honest comparison of Shopify and a custom-built online store for Nigerian businesses — control, flexibility, and who each suits.</p>
+          <span class="read">Read →</span>
+        </a>
+
+        <a class="blog-card" href="/do-small-businesses-in-port-harcourt-need-a-website">
+          <span class="chip">Business</span>
+          <h3>Do small businesses in Port Harcourt need a website?</h3>
+          <p>When a small business can survive without a website, when it can't, and how to decide for your own business.</p>
+          <span class="read">Read →</span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    © <span id="yr"></span> Fritt. Concept demos are anonymised and not affiliated with any real business.
+    <div class="socials">
+      <a href="https://instagram.com/frittdev" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://youtube.com/@frittdev" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://x.com/frittdev" target="_blank" rel="noopener">X</a>
+      <a href="https://tiktok.com/@frittdevs" target="_blank" rel="noopener">TikTok</a>
+    </div>
+    <div class="frittLinks">
+      <a href="https://fritt.org">Fritt</a> ·
+      <a href="https://tracker.fritt.org">Fritt Tracker</a> ·
+      <a href="https://roastroom.fritt.org">The Roast Room</a>
+    </div>
+  </div>
+</footer>
+<script>document.getElementById("yr").textContent = new Date().getFullYear();</script>
+</body>
+</html>

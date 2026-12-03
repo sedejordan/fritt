@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Fritt — business websites and ecommerce stores">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Fritt — websites that convert">
   <defs>
     <radialGradient id="glowBlue" cx="1040" cy="70" r="300" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#eaf3ff"/>
@@ -25,14 +25,14 @@
 
   <!-- wordmark -->
   <text x="164" y="101" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="0.5" fill="#0f2748">Fritt</text>
-  <text x="166" y="125" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="3.5" fill="#5d6b7c">WEBSITES BY JORDAN SEDE</text>
+  <text x="166" y="125" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="3.5" fill="#5d6b7c">WEBSITES THAT CONVERT</text>
 
   <!-- kicker -->
-  <text x="80" y="254" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" letter-spacing="5" fill="#c08a2e">BUSINESS WEBSITES · ECOMMERCE STORES</text>
+  <text x="80" y="254" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" letter-spacing="5" fill="#c08a2e">PREMIUM WEBSITES · PORT HARCOURT</text>
 
   <!-- headline -->
-  <text x="80" y="345" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="70" font-weight="800" letter-spacing="-2" fill="#0f2748">Websites that make small</text>
-  <text x="80" y="431" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="70" font-weight="800" letter-spacing="-2" fill="#0f2748">businesses look <tspan fill="#1f7a4d">serious.</tspan></text>
+  <text x="80" y="345" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="70" font-weight="800" letter-spacing="-2" fill="#0f2748">Websites that convert</text>
+  <text x="80" y="431" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="70" font-weight="800" letter-spacing="-2" fill="#0f2748">visitors into <tspan fill="#1f7a4d">customers.</tspan></text>
 
   <!-- feature pills -->
   <g font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#5d6b7c">
@@ -49,5 +49,5 @@
   <!-- footer -->
   <line x1="80" y1="552" x2="1120" y2="552" stroke="#e3e9f0" stroke-width="1"/>
   <text x="80" y="592" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#0f2748">fritt.org</text>
-  <text x="1120" y="592" text-anchor="end" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#5d6b7c">Clean, credible sites built to earn trust</text>
+  <text x="1120" y="592" text-anchor="end" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#5d6b7c">Engaging, interactive sites built to convert</text>
 </svg>

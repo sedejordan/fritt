@@ -4,29 +4,29 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<title>Ecommerce Developer in Port Harcourt | Fritt</title>
+<title>Online Store Development in Port Harcourt | Fritt</title>
 <link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#0f2748">
-<meta name="description" content="Ecommerce website developer in Port Harcourt. Online stores from ₦500,000 with up to 20 products, checkout and payments, delivery options, and training.">
+<meta name="description" content="Online store development in Port Harcourt. Custom, mobile-first stores with cart, checkout and payments, delivery options, and training so you can manage products and orders yourself.">
 <link rel="canonical" href="https://fritt.org/ecommerce-website-developer-port-harcourt">
-<meta property="og:title" content="Ecommerce Developer in Port Harcourt | Fritt">
+<meta property="og:title" content="Online Store Development in Port Harcourt | Fritt">
 <meta property="og:site_name" content="Fritt">
-<meta property="og:description" content="Ecommerce website developer in Port Harcourt. Online stores from ₦500,000 with up to 20 products, checkout and payments, delivery options, and training.">
-<meta name="twitter:title" content="Ecommerce Developer in Port Harcourt | Fritt">
-<meta name="twitter:description" content="Ecommerce website developer in Port Harcourt. Online stores from ₦500,000 with up to 20 products, checkout and payments, delivery options, and training.">
+<meta property="og:description" content="Online store development in Port Harcourt. Custom, mobile-first stores with cart, checkout and payments, delivery options, and training so you can manage products and orders yourself.">
+<meta name="twitter:title" content="Online Store Development in Port Harcourt | Fritt">
+<meta name="twitter:description" content="Online store development in Port Harcourt. Custom, mobile-first stores with cart, checkout and payments, delivery options, and training so you can manage products and orders yourself.">
 <meta property="og:url" content="https://fritt.org/ecommerce-website-developer-port-harcourt">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://fritt.org/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Fritt business websites and ecommerce stores">
+<meta property="og:image:alt" content="Fritt — websites that convert">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://fritt.org/og.png">
-<meta name="twitter:image:alt" content="Fritt business websites and ecommerce stores">
+<meta name="twitter:image:alt" content="Fritt — websites that convert">
 <style>
 :root{
   --navy:#0f2748;--green:#1f7a4d;--gold:#c08a2e;--soft:#f5f8fb;
@@ -38,16 +38,16 @@ body{margin:0;background:#fff;color:var(--navy);font-family:"Segoe UI",Roboto,He
 a{color:inherit}
 .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
 header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:14px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:.02em}
 .logo-mark{width:38px;height:38px;border-radius:10px;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:Georgia,serif;font-weight:700;border-bottom:3px solid var(--gold)}
 .logo small{display:block;font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600}
 nav a.link{text-decoration:none;margin-left:22px;font-size:.92rem;font-weight:600}
+nav a.link:hover{color:var(--green)}
 .btn{display:inline-block;padding:13px 22px;border-radius:10px;text-decoration:none;font-weight:700;font-size:.94rem;border:2px solid var(--green);background:var(--green);color:#fff;transition:.2s}
 .btn:hover{transform:translateY(-2px)}
 .btn.alt{background:#fff;color:var(--navy);border-color:var(--navy)}
 .btn.alt:hover{background:var(--navy);color:#fff}
-.btn.small{padding:9px 16px;font-size:.86rem}
 .hero{padding:80px 0 70px;background:radial-gradient(circle at 88% 12%,#eaf3ff 0 220px,transparent 221px),radial-gradient(circle at 8% 85%,#eaf7ef 0 170px,transparent 171px)}
 .hero-grid{display:grid;gap:38px;align-items:center}
 @media(min-width:880px){.hero-grid{grid-template-columns:1.2fr .8fr}}
@@ -68,88 +68,54 @@ h2{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin:10px 0 12px;letter
 .grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
 .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;transition:.2s}
 .card:hover{border-color:var(--green);box-shadow:0 12px 30px rgba(15,39,72,.08);transform:translateY(-3px)}
-.card .icon{font-size:1.7rem}
-.card h3{margin:12px 0 6px;font-size:1.1rem}
+.card h3{margin:0 0 6px;font-size:1.1rem}
 .card p{margin:0;color:var(--muted);font-size:.95rem}
-.packages{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
-.package{background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px;position:relative}
-.package.featured{border-color:var(--green);box-shadow:0 16px 40px rgba(31,122,77,.12)}
-.badge{position:absolute;top:-13px;left:24px;background:var(--green);color:#fff;padding:5px 12px;border-radius:999px;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
-.price{font-size:1.9rem;font-weight:800;line-height:1.1;margin:12px 0 2px}
-.price span{font-size:.92rem;color:var(--muted);font-weight:600}
-.package ul{padding-left:20px;color:var(--muted);margin:16px 0 22px}
-.package li{margin:7px 0}
-.portfolio{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
-.project{display:block;text-decoration:none;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff;transition:.2s}
-.project:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(15,39,72,.08)}
-.project-top{height:140px;background:linear-gradient(135deg,var(--navy),#1f5fa8);display:grid;place-items:center;color:#fff;font-family:Georgia,serif;font-size:1.35rem}
-.project:nth-child(2) .project-top{background:linear-gradient(135deg,#1f7a4d,#3aa76d)}
-.project:nth-child(3) .project-top{background:linear-gradient(135deg,#8a5a1f,#c08a2e)}
-.project:nth-child(4) .project-top{background:linear-gradient(135deg,#1f3a5f,#0f2748)}
-.project-body{padding:18px}
-.project-body small{display:inline-block;background:#eaf7ef;color:var(--green);padding:4px 10px;border-radius:999px;font-weight:800;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase}
-.project-body h3{margin:10px 0 6px;font-size:1rem}
-.project-body p{margin:0;color:var(--muted);font-size:.9rem}
 .process{counter-reset:step}
 .step{position:relative;padding:24px 24px 24px 78px;background:#fff;border:1px solid var(--line);border-radius:18px}
 .step::before{counter-increment:step;content:counter(step);position:absolute;left:22px;top:22px;width:42px;height:42px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:800}
 .step h3{margin:0 0 6px;font-size:1.02rem}
 .step p{margin:0;color:var(--muted);font-size:.94rem}
-.faq{display:grid;gap:12px}
-details{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:#fff}
-summary{font-weight:800;cursor:pointer;font-size:.98rem}
-details p{color:var(--muted);margin:10px 0 0;font-size:.94rem}
 .contact{background:var(--navy);color:#fff;border-radius:26px;padding:44px 30px;display:grid;gap:24px}
 @media(min-width:820px){.contact{grid-template-columns:1.2fr .8fr;padding:52px}}
 .contact p{color:rgba(255,255,255,.78);max-width:52ch;font-size:.98rem}
 .contact a.btn{background:var(--gold);border-color:var(--gold);color:#1b1305}
 .contact a.btn.alt{background:transparent;color:#fff;border-color:#fff}
-footer{border-top:1px solid var(--line);padding:28px 22px;color:var(--muted);font-size:.88rem;text-align:center}
-footer .frittLinks{margin-top:8px}
+.contact .socials{margin-top:16px;display:flex;gap:16px;flex-wrap:wrap;font-size:.92rem}
+.contact .socials a{text-decoration:none;font-weight:700;color:#fff;opacity:.9}
+.contact .socials a:hover{color:var(--gold);opacity:1}
+footer{border-top:1px solid var(--line);padding:32px 22px;color:var(--muted);font-size:.88rem;text-align:center}
+footer .frittLinks{margin-top:10px}
 footer .frittLinks a{text-decoration:none;font-weight:600}
+footer .socials{margin-top:14px;display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+footer .socials a{text-decoration:none;font-weight:600;color:var(--muted)}
+footer .socials a:hover{color:var(--navy)}
 @media(max-width:680px){
-  nav a.link{display:none}
+  .nav{height:auto;padding:14px 0;flex-wrap:wrap;justify-content:center;gap:6px}
+  .logo{width:100%;justify-content:center}
+  nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px}
+  nav a.link{margin-left:0;font-size:.85rem}
   .hero{padding:52px 0 56px}
   section{padding:54px 0}
 }
-.package .addon{
-  font-size:.9rem;
-  color:var(--muted);
-  background:#fff8e6;
-  border:1px solid #f0dfb2;
-  padding:12px 14px;
-  border-radius:12px;
-  margin:0 0 20px;
-}
-.package .addon strong{color:var(--navy)}
 </style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Service",
-  "name": "Ecommerce website development in Port Harcourt",
+  "name": "Online store development in Port Harcourt",
   "url": "https://fritt.org/ecommerce-website-developer-port-harcourt",
-  "serviceType": "Ecommerce website development",
-  "description": "Online store development for sellers in Port Harcourt: up to 20 products, cart, checkout and payments, delivery options, and training to manage products and orders.",
+  "serviceType": "Online store development",
+  "description": "Custom online store development for sellers in Port Harcourt: product catalogue, cart, checkout and payments, delivery options, and training to manage products and orders.",
   "provider": {
     "@type": "ProfessionalService",
     "name": "Fritt",
     "url": "https://fritt.org/",
-    "telephone": "+2349169472000"
+    "telephone": "+2349169472000",
+    "email": "business@fritt.org"
   },
   "areaServed": {
     "@type": "City",
     "name": "Port Harcourt"
-  },
-  "offers": {
-    "@type": "Offer",
-    "name": "Ecommerce Starter",
-    "priceCurrency": "NGN",
-    "priceSpecification": {
-      "@type": "PriceSpecification",
-      "minPrice": 500000,
-      "priceCurrency": "NGN"
-    }
   }
 }
 </script>
@@ -167,7 +133,7 @@ footer .frittLinks a{text-decoration:none;font-weight:600}
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "Ecommerce website developer in Port Harcourt for online stores.",
+      "name": "Online store development in Port Harcourt.",
       "item": "https://fritt.org/ecommerce-website-developer-port-harcourt"
     }
   ]
@@ -179,14 +145,13 @@ footer .frittLinks a{text-decoration:none;font-weight:600}
   <div class="wrap nav">
     <a class="logo" href="/">
       <span class="logo-mark">F</span>
-      <span><b>Fritt</b><small>Websites by Jordan Sede</small></span>
+      <span><b>Fritt</b><small>Websites that convert</small></span>
     </a>
     <nav>
       <a class="link" href="/#services">Services</a>
-      <a class="link" href="/#packages">Packages</a>
       <a class="link" href="/#work">Work</a>
+      <a class="link" href="/blog">Blog</a>
       <a class="link" href="/#contact">Contact</a>
-      <a class="btn small" href="https://wa.me/2349169472000?text=Hi%20Fritt%2C%20I%20need%20a%20website." target="_blank" rel="noopener">WhatsApp</a>
     </nav>
   </div>
 </header>
@@ -195,21 +160,21 @@ footer .frittLinks a{text-decoration:none;font-weight:600}
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <div class="kicker">Ecommerce · Port Harcourt</div>
-        <h1>Ecommerce website developer in Port Harcourt for <em>online stores.</em></h1>
-        <p class="lead">I’m Jordan, founder of Fritt. I build online stores for sellers in Port Harcourt, with products, checkout, payments, and delivery options set up, and training so you can run the store yourself.</p>
+        <div class="kicker">Online stores · Port Harcourt</div>
+        <h1>Online store development in Port Harcourt for <em>sellers ready to grow.</em></h1>
+        <p class="lead">I'm Jordan, founder of Fritt. I build online stores for sellers in Port Harcourt with products, checkout, payments and delivery options set up, and training so you can run the store yourself.</p>
         <div class="cta">
-          <a class="btn" href="https://wa.me/2349169472000?text=Hi%20Fritt%2C%20I%20need%20a%20website." target="_blank" rel="noopener">WhatsApp me</a>
-          <a class="btn alt" href="#price">See the price</a>
+          <a class="btn" href="https://wa.me/2349169472000?text=Hi%20Fritt%2C%20I%20need%20an%20online%20store." target="_blank" rel="noopener">WhatsApp me</a>
+          <a class="btn alt" href="#includes">See what's included</a>
         </div>
       </div>
       <div class="hero-card">
-        <h3>Ecommerce Starter at a glance</h3>
+        <h3>Online Store at a glance</h3>
         <ul>
-          <li>From ₦500,000, fixed price</li>
-          <li>Up to 20 products</li>
-          <li>Ready in 14 to 21 working days</li>
-          <li>Two rounds of revisions</li>
+          <li>Custom, mobile-first design</li>
+          <li>Product catalogue, cart and checkout</li>
+          <li>Payments set up on your own account</li>
+          <li>Typically ready in 14 to 21 working days</li>
           <li>Domain and standard hosting for the first year</li>
         </ul>
       </div>
@@ -220,16 +185,16 @@ footer .frittLinks a{text-decoration:none;font-weight:600}
     <div class="wrap">
       <div class="eyebrow">Why it matters</div>
       <h2>Why sell online from Port Harcourt</h2>
-      <p class="sub">An online store lets customers browse your products and order without waiting for you to reply to every message. It keeps your products, prices, and orders in one place instead of scattered across chats and social media posts, and it is open when you are busy.</p>
+      <p class="sub">An online store lets customers browse your products and order without waiting for you to reply to every message. It keeps your products and orders in one place instead of scattered across chats and social media posts, and it is open when you are busy.</p>
     </div>
   </section>
 
-  <section class="soft">
+  <section id="includes" class="soft">
     <div class="wrap">
       <div class="eyebrow">What you get</div>
-      <h2>What the Ecommerce Starter package includes</h2>
+      <h2>What the Online Store includes</h2>
       <div class="grid">
-        <div class="card"><h3>Up to 20 products</h3><p>Your products set up with photos, descriptions, and prices.</p></div>
+        <div class="card"><h3>Product catalogue</h3><p>Your products set up with photos, descriptions, and prices.</p></div>
         <div class="card"><h3>Cart and checkout</h3><p>Customers add items to a cart and check out on their own.</p></div>
         <div class="card"><h3>Payments</h3><p>Payments set up on your own account, so customers pay online and the money goes straight to you.</p></div>
         <div class="card"><h3>Delivery options</h3><p>Delivery choices built into checkout, so customers know what to expect.</p></div>
@@ -237,42 +202,25 @@ footer .frittLinks a{text-decoration:none;font-weight:600}
         <div class="card"><h3>Domain and hosting</h3><p>Your domain and standard hosting are included for the first year. After that, you pay the renewals.</p></div>
         <div class="card"><h3>Two rounds of revisions</h3><p>You review the build and we make the agreed changes, twice.</p></div>
       </div>
-    </div>
-  </section>
-
-  <section id="price">
-    <div class="wrap">
-      <div class="eyebrow">Price and timeline</div>
-      <h2>Online store prices in Port Harcourt</h2>
-      <p class="sub">A fixed starting price, stated up front.</p>
-      <div class="packages">
-        <div class="package featured">
-          <h3>Ecommerce Starter</h3>
-          <div class="price">₦500,000</div>
-          <p>Fixed starting price. Ready in 14 to 21 working days.</p>
-          <p class="addon">Final quote depends on your products and features. I send a short written scope, timeline, and fixed price before any work begins. Optional monthly maintenance from <strong>₦25,000</strong> covers updates, backups, security, and small edits. Domain and hosting renewals after the first year are paid separately.</p>
-          <a class="btn" href="https://wa.me/2349169472000?text=Hi%20Fritt%2C%20I%20want%20the%20Ecommerce%20Starter%20package." target="_blank" rel="noopener">Start Ecommerce Store</a>
-        </div>
-      </div>
-      <p class="sub" style="margin-top:22px">Need a business website instead of a store? See <a href="/website-design-port-harcourt">website design in Port Harcourt</a>, from ₦300,000.</p>
-    </div>
-  </section>
-
-  <section class="soft">
-    <div class="wrap">
-      <div class="eyebrow">Is it right for you</div>
-      <h2>Who the Ecommerce Starter suits</h2>
-      <p class="sub">It suits sellers who are ready to take orders online, with a first range of up to 20 products. If you need more products or extra features, message me what you have in mind and I will quote it separately. Payments run through your own account with Flutterwave, Paystack, or Stripe where your business is eligible. Read <a href="/how-to-accept-payments-on-a-nigerian-website">how to accept payments on a Nigerian website</a>, or compare <a href="/shopify-vs-custom-built-store-nigeria">Shopify and a custom built store</a>.</p>
+      <p class="sub" style="margin-top:24px">Need a business website instead of a store? See <a href="/website-design-port-harcourt">website design in Port Harcourt</a>.</p>
     </div>
   </section>
 
   <section>
     <div class="wrap">
+      <div class="eyebrow">Is it right for you</div>
+      <h2>Who the Online Store suits</h2>
+      <p class="sub">It suits sellers who are ready to take orders online. If you need extra products or features, message me what you have in mind and I will quote it separately. Payments run through your own account with Flutterwave, Paystack, or Stripe where your business is eligible. Read <a href="/how-to-accept-payments-on-a-nigerian-website">how to accept payments on a Nigerian website</a>, or compare <a href="/shopify-vs-custom-built-store-nigeria">Shopify and a custom built store</a>.</p>
+    </div>
+  </section>
+
+  <section class="soft">
+    <div class="wrap">
       <div class="eyebrow">Process</div>
       <h2>How it works</h2>
       <div class="process" style="display:grid;gap:14px;margin-top:24px">
         <div class="step"><h3>Message me</h3><p>Tell me what you sell and how you want customers to order.</p></div>
-        <div class="step"><h3>Scope and price</h3><p>I send a short written scope, timeline, and fixed price.</p></div>
+        <div class="step"><h3>Scope and timeline</h3><p>I send a short written scope and timeline before work begins.</p></div>
         <div class="step"><h3>Build and review</h3><p>I build the store, you review it, and we do the agreed revisions.</p></div>
         <div class="step"><h3>Launch and training</h3><p>I launch the store, train you to manage it, and stay available for 30 days.</p></div>
       </div>
@@ -280,20 +228,28 @@ footer .frittLinks a{text-decoration:none;font-weight:600}
     </div>
   </section>
 
-  <section id="contact" class="soft">
+  <section id="contact">
     <div class="wrap">
       <div class="contact">
         <div>
           <div class="eyebrow">Contact</div>
           <h2>Ready to open your online store?</h2>
-          <p>Message me on WhatsApp. Tell me what you sell and roughly how many products you have, and I will reply with the next steps.</p>
+          <p>Message me on WhatsApp. Tell me what you sell and roughly how many products you have, and I'll reply with the next steps.</p>
           <div class="cta">
-            <a class="btn" href="https://wa.me/2349169472000?text=Hi%20Fritt%2C%20I%20need%20a%20website." target="_blank" rel="noopener">WhatsApp +234 916 947 2000</a>
+            <a class="btn" href="https://wa.me/2349169472000?text=Hi%20Fritt%2C%20I%20need%20an%20online%20store." target="_blank" rel="noopener">WhatsApp +234 916 947 2000</a>
             <a class="btn alt" href="tel:+2349169472000">Call</a>
+          </div>
+          <div class="socials">
+            <a href="https://instagram.com/frittdev" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://youtube.com/@frittdev" target="_blank" rel="noopener">YouTube</a>
+            <a href="https://x.com/frittdev" target="_blank" rel="noopener">X</a>
+            <a href="https://tiktok.com/@frittdevs" target="_blank" rel="noopener">TikTok</a>
           </div>
         </div>
         <div>
-          <p><strong>Fritt</strong><br>Founded by Jordan Sede<br>Port Harcourt, Nigeria<br>Working locally and remotely.</p>
+          <p><strong>Fritt</strong><br>Port Harcourt, Nigeria<br>Working locally and remotely.</p>
+          <p><strong>Email:</strong> <a href="mailto:business@fritt.org" style="color:#fff">business@fritt.org</a><br>
+          <strong>WhatsApp:</strong> +234 916 947 2000</p>
         </div>
       </div>
     </div>
@@ -302,7 +258,13 @@ footer .frittLinks a{text-decoration:none;font-weight:600}
 
 <footer>
   <div class="wrap">
-    © <span id="yr"></span> Fritt. <a href="/">Back to the homepage</a>
+    © <span id="yr"></span> Fritt. Concept demos are anonymised and not affiliated with any real business.
+    <div class="socials">
+      <a href="https://instagram.com/frittdev" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://youtube.com/@frittdev" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://x.com/frittdev" target="_blank" rel="noopener">X</a>
+      <a href="https://tiktok.com/@frittdevs" target="_blank" rel="noopener">TikTok</a>
+    </div>
     <div class="frittLinks">
       <a href="https://fritt.org">Fritt</a> ·
       <a href="https://tracker.fritt.org">Fritt Tracker</a> ·
